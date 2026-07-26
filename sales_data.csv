@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Quantity,Price,Sales,Profit,City,Payment_Mode
+ORD0001,2024-05-05,Customer_58,Mouse,Electronics,1,700,700,170.2,Nagpur,UPI
+ORD0002,2024-01-17,Customer_8,Headphones,Electronics,1,2500,2500,524.77,Pune,Card
+ORD0003,2024-10-14,Customer_51,Chair,Furniture,5,3500,17500,3717.77,Chennai,Card
+ORD0004,2024-01-04,Customer_195,Printer,Electronics,5,12000,60000,8472.12,Nagpur,Net Banking
+ORD0005,2024-06-21,Customer_27,Notebook,Stationery,3,80,240,27.41,Pune,Net Banking
+ORD0006,2024-11-05,Customer_68,Mouse,Electronics,3,700,2100,559.54,Mumbai,Net Banking
+ORD0007,2024-07-12,Customer_21,Headphones,Electronics,1,2500,2500,735.21,Bengaluru,Cash
+ORD0008,2024-01-24,Customer_170,Bottle,Accessories,2,300,600,141.0,Delhi,Cash
+ORD0009,2024-07-13,Customer_72,Mouse,Electronics,2,700,1400,378.88,Kolkata,Cash
+ORD0010,2024-12-09,Customer_69,Keyboard,Electronics,3,1200,3600,569.37,Pune,Card
+ORD0011,2024-07-13,Customer_70,Headphones,Electronics,2,2500,5000,579.74,Delhi,Cash
+ORD0012,2024-06-10,Customer_103,Laptop,Electronics,2,55000,110000,28687.62,Bengaluru,UPI
+ORD0013,2024-06-10,Customer_55,Chair,Furniture,5,3500,17500,4774.02,Kolkata,Net Banking
+ORD0014,2024-05-06,Customer_191,Printer,Electronics,2,12000,24000,3318.57,Bengaluru,Net Banking
+ORD0015,2024-03-11,Customer_131,Bottle,Accessories,4,300,1200,191.57,Kolkata,UPI
+ORD0016,2024-03-22,Customer_203,Laptop,Electronics,1,55000,55000,6249.38,Chennai,UPI
+ORD0017,2024-08-27,Customer_136,Pen,Stationery,4,20,80,16.89,Bengaluru,UPI
+ORD0018,2024-11-24,Customer_88,Mouse,Electronics,5,700,3500,858.18,Pune,Cash
+ORD0019,2024-05-14,Customer_249,Pen,Stationery,2,20,40,7.19,Nagpur,UPI
+ORD0020,2024-03-19,Customer_96,Table,Furniture,5,6000,30000,6419.2,Nagpur,UPI
+ORD0021,2024-02-27,Customer_238,Bottle,Accessories,3,300,900,168.74,Hyderabad,Cash
+ORD0022,2024-10-17,Customer_243,Chair,Furniture,1,3500,3500,465.47,Pune,UPI
+ORD0023,2024-09-29,Customer_197,Printer,Electronics,1,12000,12000,3541.88,Nagpur,Card
+ORD0024,2024-09-27,Customer_224,Printer,Electronics,5,12000,60000,6979.68,Chennai,Card
+ORD0025,2024-07-23,Customer_172,Headphones,Electronics,2,2500,5000,1184.24,Hyderabad,Net Banking
+ORD0026,2024-04-25,Customer_17,Headphones,Electronics,4,2500,10000,1066.21,Hyderabad,UPI
+ORD0027,2024-04-22,Customer_2,Bottle,Accessories,5,300,1500,195.94,Pune,UPI
+ORD0028,2024-06-18,Customer_19,Chair,Furniture,1,3500,3500,977.17,Delhi,Cash
+ORD0029,2024-10-19,Customer_148,Printer,Electronics,2,12000,24000,4767.16,Kolkata,Card
+ORD0030,2024-02-19,Customer_169,Printer,Electronics,4,12000,48000,5850.73,Chennai,Cash
+ORD0031,2024-01-28,Customer_173,Pen,Stationery,4,20,80,14.62,Pune,UPI
+ORD0032,2024-02-25,Customer_64,Pen,Stationery,3,20,60,15.37,Delhi,Card
+ORD0033,2024-04-03,Customer_72,Headphones,Electronics,4,2500,10000,1108.4,Kolkata,Card
+ORD0034,2024-10-08,Customer_26,Mouse,Electronics,4,700,2800,721.74,Mumbai,UPI
+ORD0035,2024-09-05,Customer_124,Mouse,Electronics,2,700,1400,163.22,Delhi,Net Banking
+ORD0036,2024-07-18,Customer_68,Laptop,Electronics,2,55000,110000,17971.15,Kolkata,Cash
+ORD0037,2024-09-06,Customer_40,Pen,Stationery,5,20,100,22.56,Delhi,Cash
+ORD0038,2024-10-04,Customer_16,Chair,Furniture,1,3500,3500,725.97,Hyderabad,UPI
+ORD0039,2024-09-28,Customer_41,Laptop,Electronics,5,55000,275000,50845.71,Mumbai,UPI
+ORD0040,2024-12-11,Customer_221,Keyboard,Electronics,1,1200,1200,253.09,Delhi,Net Banking
+ORD0041,2024-10-31,Customer_11,Mouse,Electronics,5,700,3500,469.59,Pune,Net Banking
+ORD0042,2024-05-13,Customer_53,Bottle,Accessories,5,300,1500,292.52,Hyderabad,Card
+ORD0043,2024-11-26,Customer_77,Table,Furniture,4,6000,24000,2611.04,Kolkata,Cash
+ORD0044,2024-10-15,Customer_26,Mouse,Electronics,1,700,700,126.58,Pune,Card
+ORD0045,2024-06-27,Customer_226,Headphones,Electronics,3,2500,7500,818.55,Pune,Card
+ORD0046,2024-10-05,Customer_181,Notebook,Stationery,3,80,240,27.53,Bengaluru,UPI
+ORD0047,2024-02-23,Customer_241,Headphones,Electronics,3,2500,7500,2137.4,Nagpur,Cash
+ORD0048,2024-03-20,Customer_70,Mouse,Electronics,1,700,700,170.33,Bengaluru,Card
+ORD0049,2024-05-15,Customer_130,Notebook,Stationery,2,80,160,37.0,Kolkata,Cash
+ORD0050,2024-05-21,Customer_12,Laptop,Electronics,1,55000,55000,12074.84,Mumbai,Cash
+ORD0051,2024-08-14,Customer_142,Keyboard,Electronics,3,1200,3600,415.97,Chennai,UPI
+ORD0052,2024-12-19,Customer_232,Mouse,Electronics,1,700,700,201.54,Nagpur,UPI
+ORD0053,2024-08-08,Customer_33,Notebook,Stationery,5,80,400,80.62,Mumbai,Cash
+ORD0054,2024-04-17,Customer_175,Notebook,Stationery,1,80,80,22.22,Delhi,UPI
+ORD0055,2024-07-27,Customer_250,Notebook,Stationery,5,80,400,109.8,Nagpur,Card
+ORD0056,2024-01-13,Customer_46,Keyboard,Electronics,2,1200,2400,657.39,Hyderabad,Net Banking
+ORD0057,2024-12-25,Customer_28,Chair,Furniture,3,3500,10500,1207.75,Chennai,UPI
+ORD0058,2024-08-23,Customer_90,Printer,Electronics,2,12000,24000,2973.74,Bengaluru,Card
+ORD0059,2024-07-23,Customer_85,Chair,Furniture,1,3500,3500,788.23,Bengaluru,UPI
+ORD0060,2024-07-23,Customer_174,Table,Furniture,3,6000,18000,3980.27,Hyderabad,UPI
+ORD0061,2024-05-15,Customer_10,Mouse,Electronics,3,700,2100,250.5,Pune,Net Banking
+ORD0062,2024-09-18,Customer_30,Notebook,Stationery,3,80,240,42.24,Chennai,Card
+ORD0063,2024-01-01,Customer_134,Table,Furniture,1,6000,6000,1415.6,Delhi,Cash
+ORD0064,2024-06-18,Customer_160,Pen,Stationery,1,20,20,5.78,Hyderabad,UPI
+ORD0065,2024-07-28,Customer_84,Table,Furniture,5,6000,30000,4441.28,Chennai,Cash
+ORD0066,2024-12-06,Customer_241,Headphones,Electronics,2,2500,5000,611.02,Chennai,Card
+ORD0067,2024-10-07,Customer_214,Bottle,Accessories,5,300,1500,219.31,Mumbai,Cash
+ORD0068,2024-10-23,Customer_156,Table,Furniture,2,6000,12000,2094.9,Hyderabad,Net Banking
+ORD0069,2024-09-18,Customer_122,Printer,Electronics,4,12000,48000,10974.62,Nagpur,UPI
+ORD0070,2024-11-13,Customer_86,Table,Furniture,5,6000,30000,6781.44,Pune,Card
+ORD0071,2024-03-16,Customer_7,Table,Furniture,2,6000,12000,3089.33,Mumbai,Card
+ORD0072,2024-02-07,Customer_117,Printer,Electronics,5,12000,60000,16016.54,Chennai,Card
+ORD0073,2024-03-16,Customer_168,Pen,Stationery,4,20,80,13.43,Mumbai,UPI
+ORD0074,2024-12-22,Customer_133,Pen,Stationery,2,20,40,4.75,Kolkata,UPI
+ORD0075,2024-03-03,Customer_117,Headphones,Electronics,2,2500,5000,1409.22,Nagpur,Net Banking
+ORD0076,2024-08-14,Customer_157,Headphones,Electronics,5,2500,12500,2637.49,Chennai,Net Banking
+ORD0077,2024-05-06,Customer_216,Keyboard,Electronics,4,1200,4800,859.27,Bengaluru,Net Banking
+ORD0078,2024-05-26,Customer_61,Chair,Furniture,3,3500,10500,1856.11,Bengaluru,Cash
+ORD0079,2024-03-18,Customer_60,Notebook,Stationery,5,80,400,39.09,Chennai,Card
+ORD0080,2024-06-18,Customer_139,Chair,Furniture,1,3500,3500,599.45,Kolkata,Net Banking
+ORD0081,2024-07-18,Customer_232,Laptop,Electronics,2,55000,110000,28955.97,Mumbai,Net Banking
+ORD0082,2024-06-01,Customer_193,Printer,Electronics,1,12000,12000,3448.84,Chennai,Net Banking
+ORD0083,2024-04-22,Customer_125,Headphones,Electronics,5,2500,12500,3199.64,Delhi,Cash
+ORD0084,2024-06-21,Customer_172,Pen,Stationery,4,20,80,6.91,Chennai,Card
+ORD0085,2024-09-30,Customer_7,Printer,Electronics,2,12000,24000,7098.21,Chennai,UPI
+ORD0086,2024-08-24,Customer_47,Mouse,Electronics,4,700,2800,307.59,Mumbai,Cash
+ORD0087,2024-06-16,Customer_87,Pen,Stationery,3,20,60,7.59,Chennai,Cash
+ORD0088,2024-08-28,Customer_5,Pen,Stationery,3,20,60,15.82,Mumbai,Cash
+ORD0089,2024-11-29,Customer_11,Chair,Furniture,1,3500,3500,881.55,Mumbai,Card
+ORD0090,2024-05-02,Customer_33,Chair,Furniture,1,3500,3500,758.43,Kolkata,UPI
+ORD0091,2024-05-11,Customer_197,Bottle,Accessories,2,300,600,109.38,Hyderabad,Card
+ORD0092,2024-02-28,Customer_200,Bottle,Accessories,5,300,1500,438.03,Nagpur,Cash
+ORD0093,2024-06-08,Customer_148,Mouse,Electronics,5,700,3500,299.77,Chennai,Net Banking
+ORD0094,2024-11-17,Customer_63,Chair,Furniture,1,3500,3500,735.92,Pune,Cash
+ORD0095,2024-10-16,Customer_201,Bottle,Accessories,1,300,300,76.55,Mumbai,Cash
+ORD0096,2024-02-05,Customer_130,Headphones,Electronics,4,2500,10000,2255.35,Hyderabad,UPI
+ORD0097,2024-07-04,Customer_163,Pen,Stationery,4,20,80,8.26,Kolkata,Card
+ORD0098,2024-11-29,Customer_70,Pen,Stationery,2,20,40,9.66,Kolkata,Net Banking
+ORD0099,2024-05-05,Customer_213,Pen,Stationery,5,20,100,13.9,Pune,Cash
+ORD0100,2024-10-18,Customer_157,Printer,Electronics,2,12000,24000,5882.51,Chennai,Cash
+ORD0101,2024-04-03,Customer_125,Laptop,Electronics,4,55000,220000,58786.12,Delhi,Cash
+ORD0102,2024-11-01,Customer_180,Table,Furniture,3,6000,18000,2547.45,Bengaluru,UPI
+ORD0103,2024-07-27,Customer_126,Headphones,Electronics,2,2500,5000,494.17,Delhi,Net Banking
+ORD0104,2024-02-17,Customer_76,Printer,Electronics,4,12000,48000,12213.37,Delhi,Net Banking
+ORD0105,2024-07-07,Customer_122,Chair,Furniture,3,3500,10500,2373.75,Hyderabad,Net Banking
+ORD0106,2024-08-20,Customer_70,Headphones,Electronics,3,2500,7500,1180.49,Bengaluru,Cash
+ORD0107,2024-06-10,Customer_31,Chair,Furniture,1,3500,3500,835.39,Nagpur,Card
+ORD0108,2024-10-28,Customer_195,Chair,Furniture,4,3500,14000,1971.62,Bengaluru,UPI
+ORD0109,2024-04-01,Customer_78,Chair,Furniture,3,3500,10500,1365.49,Mumbai,Card
+ORD0110,2024-10-10,Customer_75,Table,Furniture,1,6000,6000,1766.07,Nagpur,Net Banking
+ORD0111,2024-08-28,Customer_123,Mouse,Electronics,1,700,700,144.41,Kolkata,Cash
+ORD0112,2024-09-01,Customer_30,Keyboard,Electronics,1,1200,1200,162.65,Pune,Net Banking
+ORD0113,2024-12-17,Customer_14,Printer,Electronics,1,12000,12000,2483.34,Nagpur,Card
+ORD0114,2024-05-07,Customer_31,Bottle,Accessories,3,300,900,88.87,Chennai,Card
+ORD0115,2024-08-14,Customer_77,Headphones,Electronics,4,2500,10000,1791.13,Chennai,Cash
+ORD0116,2024-02-20,Customer_243,Bottle,Accessories,5,300,1500,139.88,Delhi,Card
+ORD0117,2024-03-29,Customer_142,Table,Furniture,1,6000,6000,687.32,Pune,Card
+ORD0118,2024-10-31,Customer_121,Laptop,Electronics,4,55000,220000,39404.38,Bengaluru,UPI
+ORD0119,2024-12-25,Customer_221,Chair,Furniture,3,3500,10500,2473.07,Kolkata,UPI
+ORD0120,2024-11-16,Customer_151,Chair,Furniture,3,3500,10500,2659.88,Delhi,Net Banking
+ORD0121,2024-03-17,Customer_233,Mouse,Electronics,5,700,3500,453.1,Bengaluru,Card
+ORD0122,2024-06-06,Customer_153,Mouse,Electronics,1,700,700,81.55,Bengaluru,Net Banking
+ORD0123,2024-12-24,Customer_104,Mouse,Electronics,4,700,2800,648.23,Bengaluru,Net Banking
+ORD0124,2024-08-09,Customer_189,Printer,Electronics,1,12000,12000,2538.82,Hyderabad,Cash
+ORD0125,2024-12-11,Customer_215,Laptop,Electronics,1,55000,55000,7169.99,Mumbai,Cash
+ORD0126,2024-03-30,Customer_121,Bottle,Accessories,1,300,300,74.37,Kolkata,Cash
+ORD0127,2024-09-08,Customer_249,Keyboard,Electronics,5,1200,6000,1055.37,Pune,Net Banking
+ORD0128,2024-12-09,Customer_27,Notebook,Stationery,4,80,320,49.06,Nagpur,Cash
+ORD0129,2024-07-24,Customer_209,Pen,Stationery,4,20,80,11.47,Mumbai,Net Banking
+ORD0130,2024-02-29,Customer_249,Mouse,Electronics,3,700,2100,284.61,Chennai,UPI
+ORD0131,2024-04-06,Customer_133,Headphones,Electronics,4,2500,10000,1709.14,Hyderabad,Net Banking
+ORD0132,2024-10-08,Customer_34,Printer,Electronics,1,12000,12000,1497.39,Bengaluru,Net Banking
+ORD0133,2024-11-18,Customer_156,Printer,Electronics,1,12000,12000,1036.22,Delhi,Card
+ORD0134,2024-07-27,Customer_24,Table,Furniture,5,6000,30000,2490.25,Delhi,UPI
+ORD0135,2024-03-19,Customer_128,Printer,Electronics,1,12000,12000,2669.95,Bengaluru,Cash
+ORD0136,2024-05-04,Customer_117,Pen,Stationery,4,20,80,23.65,Nagpur,Net Banking
+ORD0137,2024-03-10,Customer_222,Chair,Furniture,5,3500,17500,3356.73,Pune,Cash
+ORD0138,2024-09-16,Customer_69,Pen,Stationery,3,20,60,17.13,Mumbai,Cash
+ORD0139,2024-12-03,Customer_126,Table,Furniture,5,6000,30000,6227.49,Nagpur,Net Banking
+ORD0140,2024-10-09,Customer_196,Headphones,Electronics,4,2500,10000,1559.27,Chennai,Net Banking
+ORD0141,2024-05-02,Customer_147,Notebook,Stationery,2,80,160,47.32,Chennai,Card
+ORD0142,2024-08-30,Customer_181,Pen,Stationery,1,20,20,3.0,Chennai,Net Banking
+ORD0143,2024-03-05,Customer_129,Keyboard,Electronics,4,1200,4800,1402.85,Hyderabad,UPI
+ORD0144,2024-08-21,Customer_4,Printer,Electronics,1,12000,12000,2348.51,Nagpur,Net Banking
+ORD0145,2024-05-15,Customer_87,Keyboard,Electronics,1,1200,1200,219.95,Chennai,UPI
+ORD0146,2024-06-11,Customer_161,Notebook,Stationery,5,80,400,65.44,Kolkata,UPI
+ORD0147,2024-12-16,Customer_236,Bottle,Accessories,1,300,300,39.49,Bengaluru,Card
+ORD0148,2024-11-20,Customer_181,Mouse,Electronics,4,700,2800,826.66,Pune,Net Banking
+ORD0149,2024-01-24,Customer_84,Keyboard,Electronics,3,1200,3600,1003.51,Mumbai,Cash
+ORD0150,2024-05-05,Customer_136,Notebook,Stationery,3,80,240,41.94,Chennai,Card
+ORD0151,2024-07-14,Customer_159,Keyboard,Electronics,2,1200,2400,233.7,Delhi,Net Banking
+ORD0152,2024-11-22,Customer_66,Bottle,Accessories,2,300,600,78.65,Kolkata,Cash
+ORD0153,2024-12-12,Customer_140,Laptop,Electronics,4,55000,220000,61218.54,Nagpur,UPI
+ORD0154,2024-06-02,Customer_164,Printer,Electronics,3,12000,36000,10702.2,Chennai,Cash
+ORD0155,2024-07-15,Customer_219,Printer,Electronics,3,12000,36000,4457.8,Kolkata,UPI
+ORD0156,2024-10-21,Customer_76,Chair,Furniture,4,3500,14000,2881.52,Bengaluru,UPI
+ORD0157,2024-12-17,Customer_200,Pen,Stationery,3,20,60,4.91,Mumbai,Net Banking
+ORD0158,2024-06-29,Customer_57,Table,Furniture,2,6000,12000,2562.65,Delhi,Cash
+ORD0159,2024-11-26,Customer_11,Keyboard,Electronics,1,1200,1200,334.5,Bengaluru,Net Banking
+ORD0160,2024-03-08,Customer_24,Laptop,Electronics,5,55000,275000,44074.1,Bengaluru,Cash
+ORD0161,2024-10-03,Customer_225,Pen,Stationery,2,20,40,4.97,Hyderabad,Cash
+ORD0162,2024-09-03,Customer_248,Keyboard,Electronics,3,1200,3600,1011.93,Bengaluru,Cash
+ORD0163,2024-03-13,Customer_194,Mouse,Electronics,4,700,2800,817.14,Delhi,Net Banking
+ORD0164,2024-07-21,Customer_4,Headphones,Electronics,3,2500,7500,749.0,Bengaluru,UPI
+ORD0165,2024-12-10,Customer_68,Printer,Electronics,3,12000,36000,8208.8,Chennai,Cash
+ORD0166,2024-11-13,Customer_227,Mouse,Electronics,2,700,1400,257.21,Hyderabad,Card
+ORD0167,2024-06-03,Customer_167,Mouse,Electronics,4,700,2800,784.18,Chennai,UPI
+ORD0168,2024-06-04,Customer_127,Keyboard,Electronics,1,1200,1200,345.81,Pune,UPI
+ORD0169,2024-08-20,Customer_95,Chair,Furniture,5,3500,17500,1922.31,Chennai,Card
+ORD0170,2024-11-11,Customer_105,Pen,Stationery,1,20,20,5.27,Bengaluru,UPI
+ORD0171,2024-04-30,Customer_219,Notebook,Stationery,2,80,160,28.41,Hyderabad,UPI
+ORD0172,2024-11-26,Customer_92,Notebook,Stationery,5,80,400,111.35,Mumbai,Net Banking
+ORD0173,2024-08-20,Customer_24,Table,Furniture,2,6000,12000,3516.07,Delhi,UPI
+ORD0174,2024-03-05,Customer_202,Laptop,Electronics,3,55000,165000,22041.55,Delhi,UPI
+ORD0175,2024-04-29,Customer_85,Headphones,Electronics,2,2500,5000,1045.02,Nagpur,UPI
+ORD0176,2024-10-03,Customer_65,Table,Furniture,2,6000,12000,3567.07,Nagpur,UPI
+ORD0177,2024-05-01,Customer_151,Laptop,Electronics,2,55000,110000,9159.62,Hyderabad,UPI
+ORD0178,2024-08-03,Customer_135,Keyboard,Electronics,3,1200,3600,329.5,Pune,UPI
+ORD0179,2024-09-19,Customer_152,Printer,Electronics,4,12000,48000,12055.86,Pune,Net Banking
+ORD0180,2024-01-23,Customer_187,Headphones,Electronics,2,2500,5000,1439.96,Bengaluru,Net Banking
+ORD0181,2024-07-24,Customer_110,Laptop,Electronics,1,55000,55000,16482.9,Pune,Net Banking
+ORD0182,2024-06-13,Customer_156,Printer,Electronics,1,12000,12000,3334.06,Nagpur,UPI
+ORD0183,2024-10-26,Customer_141,Keyboard,Electronics,3,1200,3600,782.46,Hyderabad,Net Banking
+ORD0184,2024-09-15,Customer_155,Bottle,Accessories,5,300,1500,217.32,Chennai,UPI
+ORD0185,2024-04-20,Customer_111,Mouse,Electronics,5,700,3500,835.05,Kolkata,Card
+ORD0186,2024-07-23,Customer_107,Pen,Stationery,3,20,60,15.72,Pune,Cash
+ORD0187,2024-07-10,Customer_245,Pen,Stationery,3,20,60,13.58,Nagpur,Net Banking
+ORD0188,2024-02-17,Customer_111,Mouse,Electronics,1,700,700,184.09,Pune,Cash
+ORD0189,2024-10-14,Customer_144,Keyboard,Electronics,5,1200,6000,559.17,Hyderabad,UPI
+ORD0190,2024-08-04,Customer_223,Pen,Stationery,3,20,60,16.33,Mumbai,Cash
+ORD0191,2024-10-22,Customer_130,Bottle,Accessories,3,300,900,141.63,Delhi,Card
+ORD0192,2024-06-28,Customer_217,Printer,Electronics,2,12000,24000,6393.61,Hyderabad,UPI
+ORD0193,2024-08-07,Customer_217,Table,Furniture,5,6000,30000,3892.65,Mumbai,Cash
+ORD0194,2024-06-07,Customer_236,Laptop,Electronics,2,55000,110000,15413.14,Hyderabad,Cash
+ORD0195,2024-10-16,Customer_169,Laptop,Electronics,2,55000,110000,29850.68,Chennai,UPI
+ORD0196,2024-09-28,Customer_56,Keyboard,Electronics,1,1200,1200,120.22,Chennai,Net Banking
+ORD0197,2024-06-08,Customer_185,Printer,Electronics,3,12000,36000,4126.68,Hyderabad,UPI
+ORD0198,2024-11-12,Customer_13,Laptop,Electronics,2,55000,110000,12609.32,Pune,Cash
+ORD0199,2024-08-14,Customer_107,Printer,Electronics,4,12000,48000,8968.59,Bengaluru,Card
+ORD0200,2024-02-26,Customer_73,Headphones,Electronics,1,2500,2500,389.85,Kolkata,Cash
+ORD0201,2024-11-02,Customer_15,Laptop,Electronics,2,55000,110000,18365.37,Mumbai,Card
+ORD0202,2024-05-10,Customer_75,Table,Furniture,2,6000,12000,2985.8,Hyderabad,UPI
+ORD0203,2024-03-30,Customer_34,Laptop,Electronics,4,55000,220000,53755.48,Chennai,Card
+ORD0204,2024-06-30,Customer_19,Headphones,Electronics,5,2500,12500,3291.72,Chennai,UPI
+ORD0205,2024-02-09,Customer_221,Pen,Stationery,1,20,20,3.62,Hyderabad,Net Banking
+ORD0206,2024-08-01,Customer_75,Bottle,Accessories,4,300,1200,283.31,Pune,Net Banking
+ORD0207,2024-11-12,Customer_118,Laptop,Electronics,3,55000,165000,19439.0,Hyderabad,UPI
+ORD0208,2024-10-28,Customer_103,Pen,Stationery,1,20,20,2.67,Pune,Net Banking
+ORD0209,2024-03-27,Customer_20,Table,Furniture,3,6000,18000,2317.43,Pune,Card
+ORD0210,2024-11-26,Customer_209,Notebook,Stationery,3,80,240,57.61,Nagpur,Card
+ORD0211,2024-03-29,Customer_155,Mouse,Electronics,2,700,1400,190.84,Nagpur,UPI
+ORD0212,2024-10-15,Customer_195,Keyboard,Electronics,4,1200,4800,873.93,Kolkata,Cash
+ORD0213,2024-08-28,Customer_114,Notebook,Stationery,2,80,160,28.28,Bengaluru,Cash
+ORD0214,2024-02-07,Customer_80,Bottle,Accessories,1,300,300,47.23,Kolkata,Net Banking
+ORD0215,2024-05-26,Customer_20,Laptop,Electronics,1,55000,55000,8861.72,Pune,Net Banking
+ORD0216,2024-01-22,Customer_116,Printer,Electronics,5,12000,60000,12116.98,Delhi,Cash
+ORD0217,2024-02-01,Customer_116,Bottle,Accessories,4,300,1200,228.36,Pune,Cash
+ORD0218,2024-01-21,Customer_64,Mouse,Electronics,5,700,3500,777.52,Kolkata,Net Banking
+ORD0219,2024-07-05,Customer_96,Headphones,Electronics,5,2500,12500,2676.96,Bengaluru,Net Banking
+ORD0220,2024-01-27,Customer_203,Pen,Stationery,3,20,60,13.76,Hyderabad,UPI
+ORD0221,2024-07-16,Customer_73,Notebook,Stationery,1,80,80,16.22,Bengaluru,Card
+ORD0222,2024-03-13,Customer_235,Notebook,Stationery,1,80,80,16.66,Hyderabad,Cash
+ORD0223,2024-02-13,Customer_80,Pen,Stationery,2,20,40,8.44,Chennai,Cash
+ORD0224,2024-12-09,Customer_109,Keyboard,Electronics,5,1200,6000,603.36,Hyderabad,UPI
+ORD0225,2024-04-19,Customer_88,Notebook,Stationery,3,80,240,28.72,Kolkata,Card
+ORD0226,2024-05-31,Customer_217,Chair,Furniture,2,3500,7000,798.62,Pune,UPI
+ORD0227,2024-07-11,Customer_40,Notebook,Stationery,5,80,400,43.53,Nagpur,Card
+ORD0228,2024-01-23,Customer_106,Bottle,Accessories,2,300,600,143.2,Hyderabad,Card
+ORD0229,2024-08-17,Customer_60,Printer,Electronics,5,12000,60000,8561.05,Delhi,Cash
+ORD0230,2024-10-19,Customer_113,Printer,Electronics,2,12000,24000,3862.2,Kolkata,Cash
+ORD0231,2024-03-23,Customer_210,Pen,Stationery,5,20,100,19.6,Delhi,Card
+ORD0232,2024-07-09,Customer_142,Table,Furniture,1,6000,6000,1326.36,Pune,UPI
+ORD0233,2024-05-19,Customer_116,Table,Furniture,1,6000,6000,1487.31,Nagpur,Net Banking
+ORD0234,2024-06-27,Customer_239,Mouse,Electronics,2,700,1400,363.54,Mumbai,Net Banking
+ORD0235,2024-04-30,Customer_99,Laptop,Electronics,4,55000,220000,41897.14,Pune,Cash
+ORD0236,2024-02-20,Customer_215,Chair,Furniture,1,3500,3500,525.39,Hyderabad,Card
+ORD0237,2024-08-29,Customer_179,Keyboard,Electronics,1,1200,1200,171.74,Nagpur,Net Banking
+ORD0238,2024-02-10,Customer_5,Printer,Electronics,5,12000,60000,4869.32,Bengaluru,Card
+ORD0239,2024-11-07,Customer_136,Keyboard,Electronics,5,1200,6000,1721.1,Chennai,UPI
+ORD0240,2024-01-25,Customer_62,Table,Furniture,2,6000,12000,1755.04,Chennai,Net Banking
+ORD0241,2024-09-12,Customer_153,Mouse,Electronics,1,700,700,184.85,Mumbai,Card
+ORD0242,2024-11-10,Customer_91,Keyboard,Electronics,3,1200,3600,627.96,Delhi,Net Banking
+ORD0243,2024-07-03,Customer_18,Keyboard,Electronics,1,1200,1200,234.2,Mumbai,Net Banking
+ORD0244,2024-07-10,Customer_65,Printer,Electronics,1,12000,12000,2638.17,Mumbai,Cash
+ORD0245,2024-12-02,Customer_161,Mouse,Electronics,3,700,2100,279.4,Pune,Cash
+ORD0246,2024-06-22,Customer_209,Keyboard,Electronics,1,1200,1200,189.01,Nagpur,Net Banking
+ORD0247,2024-02-02,Customer_184,Printer,Electronics,2,12000,24000,6204.71,Kolkata,UPI
+ORD0248,2024-04-12,Customer_227,Table,Furniture,2,6000,12000,1075.65,Mumbai,Cash
+ORD0249,2024-10-05,Customer_122,Table,Furniture,5,6000,30000,5028.28,Bengaluru,UPI
+ORD0250,2024-01-25,Customer_222,Chair,Furniture,3,3500,10500,1664.61,Hyderabad,Cash
+ORD0251,2024-07-23,Customer_191,Mouse,Electronics,3,700,2100,369.87,Kolkata,Net Banking
+ORD0252,2024-09-11,Customer_95,Notebook,Stationery,2,80,160,30.27,Bengaluru,UPI
+ORD0253,2024-04-02,Customer_140,Pen,Stationery,1,20,20,3.49,Bengaluru,Cash
+ORD0254,2024-05-31,Customer_79,Mouse,Electronics,1,700,700,106.5,Kolkata,Net Banking
+ORD0255,2024-01-22,Customer_187,Keyboard,Electronics,4,1200,4800,755.23,Hyderabad,Net Banking
+ORD0256,2024-11-22,Customer_104,Table,Furniture,1,6000,6000,579.05,Hyderabad,Card
+ORD0257,2024-12-13,Customer_201,Laptop,Electronics,2,55000,110000,29337.8,Kolkata,UPI
+ORD0258,2024-11-26,Customer_94,Keyboard,Electronics,1,1200,1200,158.3,Hyderabad,Net Banking
+ORD0259,2024-12-13,Customer_116,Bottle,Accessories,1,300,300,63.94,Hyderabad,Cash
+ORD0260,2024-09-28,Customer_94,Printer,Electronics,1,12000,12000,2475.15,Chennai,Cash
+ORD0261,2024-01-14,Customer_189,Table,Furniture,2,6000,12000,3495.77,Nagpur,Net Banking
+ORD0262,2024-03-01,Customer_68,Headphones,Electronics,4,2500,10000,2809.79,Bengaluru,Net Banking
+ORD0263,2024-09-08,Customer_52,Chair,Furniture,5,3500,17500,2499.47,Pune,Card
+ORD0264,2024-08-15,Customer_23,Mouse,Electronics,4,700,2800,330.36,Hyderabad,Cash
+ORD0265,2024-06-02,Customer_218,Mouse,Electronics,5,700,3500,697.47,Nagpur,Card
+ORD0266,2024-04-12,Customer_203,Notebook,Stationery,5,80,400,51.73,Nagpur,Card
+ORD0267,2024-10-20,Customer_95,Printer,Electronics,1,12000,12000,1912.77,Kolkata,Card
+ORD0268,2024-07-22,Customer_184,Bottle,Accessories,1,300,300,28.34,Kolkata,Net Banking
+ORD0269,2024-06-11,Customer_165,Pen,Stationery,5,20,100,9.62,Pune,Net Banking
+ORD0270,2024-10-09,Customer_164,Printer,Electronics,5,12000,60000,9347.6,Nagpur,Card
+ORD0271,2024-01-29,Customer_213,Pen,Stationery,5,20,100,28.04,Pune,Card
+ORD0272,2024-12-29,Customer_58,Table,Furniture,2,6000,12000,1387.59,Hyderabad,Cash
+ORD0273,2024-10-09,Customer_71,Mouse,Electronics,3,700,2100,258.69,Nagpur,Cash
+ORD0274,2024-11-24,Customer_44,Bottle,Accessories,5,300,1500,150.83,Nagpur,Card
+ORD0275,2024-10-15,Customer_11,Bottle,Accessories,5,300,1500,231.41,Mumbai,UPI
+ORD0276,2024-04-17,Customer_197,Laptop,Electronics,5,55000,275000,38011.68,Chennai,UPI
+ORD0277,2024-06-03,Customer_124,Printer,Electronics,5,12000,60000,8623.67,Delhi,Net Banking
+ORD0278,2024-01-31,Customer_41,Table,Furniture,4,6000,24000,2305.3,Kolkata,Net Banking
+ORD0279,2024-11-06,Customer_37,Printer,Electronics,4,12000,48000,5994.48,Hyderabad,Cash
+ORD0280,2024-07-08,Customer_132,Notebook,Stationery,4,80,320,34.81,Pune,Cash
+ORD0281,2024-08-18,Customer_64,Chair,Furniture,4,3500,14000,1497.37,Nagpur,UPI
+ORD0282,2024-11-11,Customer_108,Laptop,Electronics,3,55000,165000,47517.47,Delhi,Card
+ORD0283,2024-04-07,Customer_196,Notebook,Stationery,5,80,400,95.46,Nagpur,Net Banking
+ORD0284,2024-06-06,Customer_128,Headphones,Electronics,4,2500,10000,1897.27,Mumbai,UPI
+ORD0285,2024-05-03,Customer_56,Pen,Stationery,5,20,100,18.06,Hyderabad,UPI
+ORD0286,2024-11-30,Customer_173,Laptop,Electronics,3,55000,165000,31164.66,Kolkata,Cash
+ORD0287,2024-08-08,Customer_35,Headphones,Electronics,1,2500,2500,665.94,Bengaluru,Cash
+ORD0288,2024-01-27,Customer_146,Pen,Stationery,3,20,60,5.4,Delhi,Cash
+ORD0289,2024-09-15,Customer_116,Headphones,Electronics,3,2500,7500,721.33,Bengaluru,UPI
+ORD0290,2024-06-22,Customer_143,Keyboard,Electronics,1,1200,1200,199.99,Hyderabad,Card
+ORD0291,2024-09-13,Customer_11,Chair,Furniture,5,3500,17500,3360.12,Mumbai,UPI
+ORD0292,2024-09-22,Customer_117,Keyboard,Electronics,3,1200,3600,924.74,Nagpur,Card
+ORD0293,2024-07-20,Customer_158,Notebook,Stationery,5,80,400,60.03,Bengaluru,Cash
+ORD0294,2024-12-28,Customer_145,Headphones,Electronics,5,2500,12500,2463.93,Bengaluru,Net Banking
+ORD0295,2024-02-26,Customer_107,Laptop,Electronics,3,55000,165000,25224.0,Bengaluru,UPI
+ORD0296,2024-12-01,Customer_201,Bottle,Accessories,4,300,1200,166.1,Delhi,UPI
+ORD0297,2024-11-18,Customer_185,Bottle,Accessories,4,300,1200,141.02,Chennai,Card
+ORD0298,2024-12-24,Customer_29,Chair,Furniture,1,3500,3500,720.88,Delhi,UPI
+ORD0299,2024-07-30,Customer_177,Printer,Electronics,3,12000,36000,6196.74,Delhi,Net Banking
+ORD0300,2024-02-01,Customer_181,Headphones,Electronics,5,2500,12500,3531.43,Nagpur,Card
+ORD0301,2024-09-01,Customer_135,Headphones,Electronics,3,2500,7500,2246.9,Chennai,Cash
+ORD0302,2024-06-24,Customer_140,Keyboard,Electronics,4,1200,4800,1347.2,Hyderabad,Cash
+ORD0303,2024-05-06,Customer_72,Bottle,Accessories,4,300,1200,146.76,Bengaluru,Card
+ORD0304,2024-12-19,Customer_181,Table,Furniture,3,6000,18000,4231.41,Kolkata,Cash
+ORD0305,2024-05-20,Customer_74,Printer,Electronics,3,12000,36000,7319.06,Pune,Net Banking
+ORD0306,2024-03-15,Customer_75,Pen,Stationery,3,20,60,17.4,Mumbai,Cash
+ORD0307,2024-12-01,Customer_66,Mouse,Electronics,3,700,2100,594.89,Kolkata,Card
+ORD0308,2024-10-14,Customer_179,Chair,Furniture,5,3500,17500,2443.86,Bengaluru,Card
+ORD0309,2024-05-02,Customer_63,Mouse,Electronics,5,700,3500,850.49,Mumbai,Card
+ORD0310,2024-06-18,Customer_184,Chair,Furniture,1,3500,3500,357.15,Kolkata,UPI
+ORD0311,2024-03-21,Customer_105,Keyboard,Electronics,1,1200,1200,350.63,Kolkata,Net Banking
+ORD0312,2024-11-26,Customer_16,Chair,Furniture,3,3500,10500,1581.9,Pune,Card
+ORD0313,2024-03-30,Customer_107,Headphones,Electronics,1,2500,2500,702.28,Nagpur,UPI
+ORD0314,2024-05-28,Customer_225,Pen,Stationery,4,20,80,9.68,Mumbai,UPI
+ORD0315,2024-06-20,Customer_73,Table,Furniture,5,6000,30000,6378.37,Kolkata,Net Banking
+ORD0316,2024-04-08,Customer_208,Keyboard,Electronics,5,1200,6000,1097.79,Pune,Cash
+ORD0317,2024-04-05,Customer_4,Keyboard,Electronics,4,1200,4800,1068.59,Hyderabad,Cash
+ORD0318,2024-11-23,Customer_230,Bottle,Accessories,2,300,600,71.17,Chennai,Net Banking
+ORD0319,2024-12-08,Customer_25,Headphones,Electronics,3,2500,7500,743.12,Nagpur,Card
+ORD0320,2024-01-04,Customer_67,Printer,Electronics,3,12000,36000,10291.74,Chennai,Card
+ORD0321,2024-06-03,Customer_150,Printer,Electronics,3,12000,36000,10435.96,Mumbai,Cash
+ORD0322,2024-03-01,Customer_120,Notebook,Stationery,2,80,160,14.99,Bengaluru,Card
+ORD0323,2024-12-26,Customer_198,Pen,Stationery,5,20,100,28.31,Bengaluru,UPI
+ORD0324,2024-04-22,Customer_246,Table,Furniture,3,6000,18000,3873.92,Nagpur,Net Banking
+ORD0325,2024-11-06,Customer_96,Keyboard,Electronics,4,1200,4800,1173.61,Chennai,Net Banking
+ORD0326,2024-12-14,Customer_194,Headphones,Electronics,2,2500,5000,1238.05,Pune,Net Banking
+ORD0327,2024-10-15,Customer_29,Headphones,Electronics,3,2500,7500,728.87,Mumbai,Card
+ORD0328,2024-06-16,Customer_219,Bottle,Accessories,5,300,1500,169.45,Kolkata,UPI
+ORD0329,2024-09-18,Customer_115,Chair,Furniture,5,3500,17500,3281.99,Mumbai,Net Banking
+ORD0330,2024-10-15,Customer_15,Keyboard,Electronics,5,1200,6000,1028.36,Kolkata,Cash
+ORD0331,2024-01-02,Customer_191,Laptop,Electronics,4,55000,220000,29915.73,Delhi,UPI
+ORD0332,2024-02-02,Customer_139,Laptop,Electronics,4,55000,220000,34275.2,Mumbai,UPI
+ORD0333,2024-04-02,Customer_197,Printer,Electronics,1,12000,12000,1717.92,Nagpur,Net Banking
+ORD0334,2024-07-12,Customer_97,Notebook,Stationery,4,80,320,57.18,Pune,Card
+ORD0335,2024-10-02,Customer_101,Notebook,Stationery,1,80,80,9.54,Nagpur,Card
+ORD0336,2024-08-25,Customer_173,Laptop,Electronics,1,55000,55000,16239.74,Chennai,Net Banking
+ORD0337,2024-03-20,Customer_71,Chair,Furniture,2,3500,7000,1269.36,Delhi,UPI
+ORD0338,2024-01-09,Customer_62,Laptop,Electronics,4,55000,220000,47362.28,Delhi,UPI
+ORD0339,2024-11-02,Customer_173,Mouse,Electronics,5,700,3500,305.85,Mumbai,Card
+ORD0340,2024-10-03,Customer_56,Laptop,Electronics,4,55000,220000,38845.8,Mumbai,Card
+ORD0341,2024-10-21,Customer_82,Headphones,Electronics,3,2500,7500,986.37,Hyderabad,Card
+ORD0342,2024-09-23,Customer_57,Table,Furniture,2,6000,12000,3562.24,Chennai,Cash
+ORD0343,2024-10-29,Customer_226,Table,Furniture,1,6000,6000,1214.87,Nagpur,Net Banking
+ORD0344,2024-06-25,Customer_242,Headphones,Electronics,4,2500,10000,903.15,Chennai,Cash
+ORD0345,2024-07-11,Customer_48,Pen,Stationery,4,20,80,9.03,Kolkata,Card
+ORD0346,2024-03-14,Customer_207,Chair,Furniture,3,3500,10500,2820.92,Kolkata,UPI
+ORD0347,2024-10-12,Customer_136,Headphones,Electronics,4,2500,10000,2929.13,Nagpur,Net Banking
+ORD0348,2024-11-27,Customer_21,Chair,Furniture,3,3500,10500,1309.71,Kolkata,Cash
+ORD0349,2024-04-07,Customer_14,Mouse,Electronics,5,700,3500,837.93,Bengaluru,Net Banking
+ORD0350,2024-02-07,Customer_49,Bottle,Accessories,5,300,1500,133.05,Delhi,Net Banking
+ORD0351,2024-01-08,Customer_55,Chair,Furniture,3,3500,10500,1540.36,Delhi,UPI
+ORD0352,2024-12-26,Customer_53,Printer,Electronics,2,12000,24000,5592.91,Chennai,Card
+ORD0353,2024-07-13,Customer_120,Headphones,Electronics,3,2500,7500,1879.6,Hyderabad,Cash
+ORD0354,2024-09-11,Customer_120,Table,Furniture,3,6000,18000,3470.75,Pune,Net Banking
+ORD0355,2024-07-30,Customer_12,Notebook,Stationery,2,80,160,25.85,Delhi,Card
+ORD0356,2024-10-26,Customer_149,Laptop,Electronics,3,55000,165000,33285.21,Chennai,Cash
+ORD0357,2024-07-13,Customer_146,Keyboard,Electronics,2,1200,2400,366.17,Delhi,Net Banking
+ORD0358,2024-09-07,Customer_248,Headphones,Electronics,3,2500,7500,1024.59,Kolkata,Net Banking
+ORD0359,2024-10-06,Customer_126,Keyboard,Electronics,3,1200,3600,422.06,Nagpur,UPI
+ORD0360,2024-02-08,Customer_242,Headphones,Electronics,1,2500,2500,661.49,Mumbai,UPI
+ORD0361,2024-04-28,Customer_18,Pen,Stationery,2,20,40,10.61,Nagpur,UPI
+ORD0362,2024-01-31,Customer_159,Chair,Furniture,5,3500,17500,3155.64,Kolkata,Net Banking
+ORD0363,2024-07-29,Customer_4,Laptop,Electronics,1,55000,55000,10839.77,Mumbai,Cash
+ORD0364,2024-12-23,Customer_173,Headphones,Electronics,3,2500,7500,628.29,Chennai,Card
+ORD0365,2024-05-03,Customer_50,Mouse,Electronics,1,700,700,136.76,Bengaluru,Cash
+ORD0366,2024-07-26,Customer_118,Table,Furniture,4,6000,24000,2337.22,Delhi,Card
+ORD0367,2024-11-28,Customer_195,Table,Furniture,1,6000,6000,1342.93,Mumbai,UPI
+ORD0368,2024-08-31,Customer_15,Pen,Stationery,4,20,80,13.04,Mumbai,Card
+ORD0369,2024-11-26,Customer_201,Mouse,Electronics,4,700,2800,744.72,Hyderabad,UPI
+ORD0370,2024-12-20,Customer_228,Headphones,Electronics,1,2500,2500,326.37,Kolkata,Cash
+ORD0371,2024-05-23,Customer_231,Laptop,Electronics,1,55000,55000,12681.59,Mumbai,Card
+ORD0372,2024-10-27,Customer_37,Notebook,Stationery,1,80,80,23.32,Chennai,UPI
+ORD0373,2024-10-17,Customer_214,Table,Furniture,2,6000,12000,2448.85,Chennai,Cash
+ORD0374,2024-12-18,Customer_186,Pen,Stationery,2,20,40,10.16,Pune,Cash
+ORD0375,2024-02-08,Customer_88,Laptop,Electronics,1,55000,55000,9688.77,Chennai,Cash
+ORD0376,2024-08-18,Customer_126,Laptop,Electronics,3,55000,165000,41642.8,Delhi,Cash
+ORD0377,2024-12-14,Customer_150,Headphones,Electronics,4,2500,10000,1750.07,Chennai,UPI
+ORD0378,2024-02-07,Customer_22,Bottle,Accessories,3,300,900,230.01,Bengaluru,Card
+ORD0379,2024-06-11,Customer_93,Pen,Stationery,2,20,40,9.71,Pune,UPI
+ORD0380,2024-05-18,Customer_27,Laptop,Electronics,3,55000,165000,29343.91,Nagpur,UPI
+ORD0381,2024-10-11,Customer_132,Keyboard,Electronics,4,1200,4800,857.98,Chennai,UPI
+ORD0382,2024-02-17,Customer_153,Laptop,Electronics,1,55000,55000,8682.36,Hyderabad,Net Banking
+ORD0383,2024-02-13,Customer_186,Laptop,Electronics,3,55000,165000,28221.31,Delhi,Card
+ORD0384,2024-06-03,Customer_69,Pen,Stationery,2,20,40,4.42,Kolkata,Card
+ORD0385,2024-08-03,Customer_77,Mouse,Electronics,2,700,1400,245.88,Kolkata,UPI
+ORD0386,2024-11-16,Customer_127,Notebook,Stationery,3,80,240,69.05,Delhi,Net Banking
+ORD0387,2024-07-21,Customer_86,Mouse,Electronics,2,700,1400,205.83,Chennai,Cash
+ORD0388,2024-11-29,Customer_250,Printer,Electronics,3,12000,36000,6290.48,Nagpur,Cash
+ORD0389,2024-04-12,Customer_123,Notebook,Stationery,5,80,400,115.36,Hyderabad,Card
+ORD0390,2024-12-21,Customer_163,Pen,Stationery,3,20,60,8.65,Kolkata,Card
+ORD0391,2024-07-20,Customer_94,Notebook,Stationery,4,80,320,45.33,Pune,Card
+ORD0392,2024-10-08,Customer_7,Bottle,Accessories,5,300,1500,179.38,Kolkata,Card
+ORD0393,2024-02-05,Customer_210,Printer,Electronics,3,12000,36000,9463.75,Chennai,Net Banking
+ORD0394,2024-12-03,Customer_40,Keyboard,Electronics,3,1200,3600,479.68,Chennai,Net Banking
+ORD0395,2024-09-02,Customer_150,Mouse,Electronics,4,700,2800,834.27,Chennai,Net Banking
+ORD0396,2024-07-03,Customer_180,Headphones,Electronics,1,2500,2500,634.9,Pune,UPI
+ORD0397,2024-11-09,Customer_12,Chair,Furniture,3,3500,10500,1224.24,Chennai,Cash
+ORD0398,2024-05-12,Customer_57,Pen,Stationery,1,20,20,1.65,Delhi,Net Banking
+ORD0399,2024-12-13,Customer_151,Notebook,Stationery,4,80,320,58.2,Nagpur,Cash
+ORD0400,2024-07-31,Customer_236,Laptop,Electronics,4,55000,220000,22660.19,Pune,UPI
+ORD0401,2024-08-21,Customer_201,Keyboard,Electronics,3,1200,3600,535.02,Delhi,Net Banking
+ORD0402,2024-12-22,Customer_116,Notebook,Stationery,4,80,320,32.47,Hyderabad,UPI
+ORD0403,2024-02-28,Customer_6,Table,Furniture,1,6000,6000,1549.45,Hyderabad,UPI
+ORD0404,2024-10-09,Customer_41,Keyboard,Electronics,2,1200,2400,464.44,Hyderabad,Net Banking
+ORD0405,2024-11-18,Customer_48,Printer,Electronics,2,12000,24000,6132.15,Nagpur,Net Banking
+ORD0406,2024-04-11,Customer_116,Pen,Stationery,1,20,20,4.84,Chennai,Net Banking
+ORD0407,2024-12-26,Customer_208,Laptop,Electronics,2,55000,110000,13779.98,Pune,UPI
+ORD0408,2024-04-10,Customer_118,Headphones,Electronics,2,2500,5000,802.37,Pune,Cash
+ORD0409,2024-06-09,Customer_153,Printer,Electronics,5,12000,60000,17550.1,Chennai,Net Banking
+ORD0410,2024-08-22,Customer_159,Bottle,Accessories,1,300,300,46.96,Nagpur,Cash
+ORD0411,2024-03-09,Customer_81,Bottle,Accessories,5,300,1500,147.97,Pune,Card
+ORD0412,2024-12-21,Customer_37,Table,Furniture,1,6000,6000,721.62,Chennai,Net Banking
+ORD0413,2024-08-04,Customer_48,Bottle,Accessories,2,300,600,123.87,Kolkata,Card
+ORD0414,2024-03-12,Customer_48,Headphones,Electronics,2,2500,5000,938.61,Hyderabad,Net Banking
+ORD0415,2024-01-05,Customer_125,Bottle,Accessories,1,300,300,81.12,Nagpur,Card
+ORD0416,2024-09-10,Customer_105,Pen,Stationery,5,20,100,19.12,Kolkata,Net Banking
+ORD0417,2024-10-16,Customer_8,Printer,Electronics,4,12000,48000,5606.2,Delhi,Cash
+ORD0418,2024-05-27,Customer_44,Laptop,Electronics,3,55000,165000,21361.82,Kolkata,Net Banking
+ORD0419,2024-02-28,Customer_69,Headphones,Electronics,5,2500,12500,1311.33,Hyderabad,UPI
+ORD0420,2024-08-05,Customer_27,Printer,Electronics,5,12000,60000,7684.75,Delhi,Cash
+ORD0421,2024-02-14,Customer_113,Laptop,Electronics,4,55000,220000,30320.26,Pune,Card
+ORD0422,2024-12-29,Customer_157,Chair,Furniture,5,3500,17500,4053.16,Chennai,Card
+ORD0423,2024-04-15,Customer_207,Bottle,Accessories,2,300,600,151.6,Mumbai,Cash
+ORD0424,2024-03-27,Customer_83,Headphones,Electronics,3,2500,7500,1584.82,Bengaluru,Cash
+ORD0425,2024-09-20,Customer_231,Bottle,Accessories,3,300,900,260.57,Pune,Card
+ORD0426,2024-12-01,Customer_33,Pen,Stationery,1,20,20,5.97,Nagpur,Card
+ORD0427,2024-12-12,Customer_101,Keyboard,Electronics,3,1200,3600,944.16,Kolkata,Card
+ORD0428,2024-07-11,Customer_116,Bottle,Accessories,3,300,900,196.31,Pune,UPI
+ORD0429,2024-12-21,Customer_240,Pen,Stationery,5,20,100,24.5,Hyderabad,Net Banking
+ORD0430,2024-02-17,Customer_188,Printer,Electronics,3,12000,36000,7489.09,Kolkata,Cash
+ORD0431,2024-08-07,Customer_212,Mouse,Electronics,5,700,3500,586.24,Delhi,Net Banking
+ORD0432,2024-06-21,Customer_141,Table,Furniture,3,6000,18000,4720.24,Nagpur,Net Banking
+ORD0433,2024-11-16,Customer_201,Notebook,Stationery,1,80,80,7.21,Kolkata,UPI
+ORD0434,2024-01-01,Customer_246,Mouse,Electronics,2,700,1400,247.92,Chennai,Card
+ORD0435,2024-05-20,Customer_24,Keyboard,Electronics,3,1200,3600,413.91,Hyderabad,Cash
+ORD0436,2024-11-28,Customer_43,Mouse,Electronics,3,700,2100,475.0,Mumbai,Net Banking
+ORD0437,2024-02-16,Customer_181,Table,Furniture,2,6000,12000,2093.17,Pune,UPI
+ORD0438,2024-10-30,Customer_58,Chair,Furniture,4,3500,14000,1360.05,Kolkata,UPI
+ORD0439,2024-08-04,Customer_178,Laptop,Electronics,3,55000,165000,42861.06,Nagpur,Net Banking
+ORD0440,2024-02-22,Customer_27,Mouse,Electronics,2,700,1400,229.99,Hyderabad,Cash
+ORD0441,2024-03-09,Customer_165,Table,Furniture,2,6000,12000,1970.38,Nagpur,UPI
+ORD0442,2024-11-28,Customer_43,Headphones,Electronics,5,2500,12500,1023.31,Kolkata,Cash
+ORD0443,2024-11-11,Customer_176,Chair,Furniture,2,3500,7000,1976.64,Kolkata,Card
+ORD0444,2024-03-04,Customer_151,Mouse,Electronics,1,700,700,77.56,Chennai,Cash
+ORD0445,2024-05-06,Customer_71,Pen,Stationery,3,20,60,15.24,Pune,Card
+ORD0446,2024-11-07,Customer_73,Headphones,Electronics,5,2500,12500,2650.02,Mumbai,Cash
+ORD0447,2024-04-06,Customer_192,Chair,Furniture,5,3500,17500,3736.67,Chennai,Cash
+ORD0448,2024-02-27,Customer_62,Laptop,Electronics,2,55000,110000,20776.28,Kolkata,UPI
+ORD0449,2024-06-11,Customer_34,Headphones,Electronics,1,2500,2500,742.79,Chennai,Net Banking
+ORD0450,2024-08-29,Customer_245,Notebook,Stationery,5,80,400,92.1,Pune,UPI
+ORD0451,2024-04-20,Customer_11,Bottle,Accessories,1,300,300,24.91,Mumbai,Net Banking
+ORD0452,2024-09-13,Customer_197,Headphones,Electronics,3,2500,7500,1637.14,Chennai,Net Banking
+ORD0453,2024-10-02,Customer_158,Pen,Stationery,1,20,20,4.42,Nagpur,Cash
+ORD0454,2024-04-14,Customer_250,Mouse,Electronics,3,700,2100,204.51,Nagpur,Cash
+ORD0455,2024-11-28,Customer_175,Pen,Stationery,5,20,100,21.95,Pune,Cash
+ORD0456,2024-02-14,Customer_237,Pen,Stationery,2,20,40,3.71,Chennai,UPI
+ORD0457,2024-06-07,Customer_171,Printer,Electronics,5,12000,60000,12836.59,Nagpur,UPI
+ORD0458,2024-03-24,Customer_128,Laptop,Electronics,2,55000,110000,25776.29,Hyderabad,Cash
+ORD0459,2024-05-17,Customer_188,Keyboard,Electronics,3,1200,3600,388.53,Pune,UPI
+ORD0460,2024-02-02,Customer_68,Notebook,Stationery,4,80,320,44.75,Pune,Net Banking
+ORD0461,2024-09-12,Customer_220,Printer,Electronics,5,12000,60000,9553.64,Nagpur,Cash
+ORD0462,2024-10-20,Customer_173,Keyboard,Electronics,3,1200,3600,900.48,Pune,Card
+ORD0463,2024-01-07,Customer_63,Headphones,Electronics,1,2500,2500,224.22,Mumbai,Net Banking
+ORD0464,2024-04-01,Customer_239,Notebook,Stationery,4,80,320,90.38,Mumbai,Net Banking
+ORD0465,2024-06-12,Customer_70,Chair,Furniture,3,3500,10500,1413.49,Pune,Cash
+ORD0466,2024-01-27,Customer_46,Mouse,Electronics,5,700,3500,798.46,Delhi,UPI
+ORD0467,2024-05-24,Customer_199,Pen,Stationery,1,20,20,5.46,Bengaluru,Cash
+ORD0468,2024-07-07,Customer_52,Mouse,Electronics,5,700,3500,631.69,Bengaluru,Cash
+ORD0469,2024-10-29,Customer_249,Bottle,Accessories,2,300,600,109.24,Kolkata,Card
+ORD0470,2024-07-28,Customer_7,Headphones,Electronics,2,2500,5000,565.62,Delhi,Cash
+ORD0471,2024-12-02,Customer_97,Laptop,Electronics,3,55000,165000,13253.07,Bengaluru,UPI
+ORD0472,2024-08-02,Customer_126,Chair,Furniture,5,3500,17500,5185.0,Mumbai,Card
+ORD0473,2024-04-28,Customer_230,Table,Furniture,1,6000,6000,537.95,Chennai,Cash
+ORD0474,2024-09-15,Customer_35,Printer,Electronics,1,12000,12000,2493.23,Chennai,UPI
+ORD0475,2024-12-05,Customer_247,Bottle,Accessories,5,300,1500,140.55,Nagpur,Card
+ORD0476,2024-07-20,Customer_180,Table,Furniture,3,6000,18000,4809.62,Hyderabad,Cash
+ORD0477,2024-04-13,Customer_35,Printer,Electronics,3,12000,36000,4730.2,Pune,Card
+ORD0478,2024-06-09,Customer_105,Mouse,Electronics,2,700,1400,250.47,Pune,Cash
+ORD0479,2024-05-15,Customer_219,Chair,Furniture,4,3500,14000,2069.59,Pune,UPI
+ORD0480,2024-12-22,Customer_155,Keyboard,Electronics,3,1200,3600,942.5,Mumbai,Card
+ORD0481,2024-05-07,Customer_248,Notebook,Stationery,2,80,160,16.01,Hyderabad,Net Banking
+ORD0482,2024-05-13,Customer_210,Headphones,Electronics,1,2500,2500,572.45,Nagpur,UPI
+ORD0483,2024-10-08,Customer_64,Pen,Stationery,4,20,80,16.18,Pune,Net Banking
+ORD0484,2024-02-01,Customer_213,Mouse,Electronics,2,700,1400,149.41,Delhi,Card
+ORD0485,2024-11-18,Customer_241,Chair,Furniture,4,3500,14000,2266.5,Pune,Cash
+ORD0486,2024-04-11,Customer_232,Mouse,Electronics,1,700,700,209.56,Kolkata,Card
+ORD0487,2024-08-24,Customer_13,Mouse,Electronics,3,700,2100,224.61,Nagpur,Net Banking
+ORD0488,2024-12-15,Customer_110,Pen,Stationery,4,20,80,6.92,Nagpur,Cash
+ORD0489,2024-08-16,Customer_227,Chair,Furniture,2,3500,7000,983.47,Nagpur,UPI
+ORD0490,2024-11-27,Customer_76,Bottle,Accessories,5,300,1500,323.6,Kolkata,Net Banking
+ORD0491,2024-05-23,Customer_99,Headphones,Electronics,4,2500,10000,934.15,Nagpur,Net Banking
+ORD0492,2024-10-05,Customer_204,Chair,Furniture,5,3500,17500,2359.22,Mumbai,Net Banking
+ORD0493,2024-09-05,Customer_89,Notebook,Stationery,4,80,320,63.93,Hyderabad,Net Banking
+ORD0494,2024-11-01,Customer_57,Table,Furniture,2,6000,12000,1028.81,Mumbai,Cash
+ORD0495,2024-10-26,Customer_60,Laptop,Electronics,4,55000,220000,43224.52,Nagpur,UPI
+ORD0496,2024-01-29,Customer_196,Chair,Furniture,2,3500,7000,970.45,Delhi,Net Banking
+ORD0497,2024-10-30,Customer_82,Notebook,Stationery,2,80,160,19.0,Hyderabad,UPI
+ORD0498,2024-10-15,Customer_243,Notebook,Stationery,5,80,400,81.6,Delhi,Net Banking
+ORD0499,2024-01-20,Customer_24,Headphones,Electronics,3,2500,7500,889.67,Mumbai,Card
+ORD0500,2024-09-01,Customer_1,Bottle,Accessories,2,300,600,50.63,Hyderabad,Card
+ORD0501,2024-06-14,Customer_16,Keyboard,Electronics,3,1200,3600,855.81,Mumbai,Card
+ORD0502,2024-09-26,Customer_221,Bottle,Accessories,2,300,600,150.22,Hyderabad,UPI
+ORD0503,2024-06-21,Customer_78,Notebook,Stationery,4,80,320,66.86,Hyderabad,Card
+ORD0504,2024-09-06,Customer_167,Keyboard,Electronics,4,1200,4800,1220.19,Hyderabad,Card
+ORD0505,2024-04-24,Customer_171,Headphones,Electronics,5,2500,12500,3164.23,Nagpur,Net Banking
+ORD0506,2024-01-01,Customer_243,Table,Furniture,3,6000,18000,1944.3,Chennai,UPI
+ORD0507,2024-11-09,Customer_57,Keyboard,Electronics,5,1200,6000,900.05,Pune,Net Banking
+ORD0508,2024-05-01,Customer_89,Keyboard,Electronics,3,1200,3600,878.31,Hyderabad,Card
+ORD0509,2024-05-15,Customer_54,Mouse,Electronics,3,700,2100,374.34,Delhi,UPI
+ORD0510,2024-01-01,Customer_13,Notebook,Stationery,3,80,240,60.75,Chennai,Net Banking
+ORD0511,2024-09-09,Customer_226,Pen,Stationery,2,20,40,10.98,Chennai,Cash
+ORD0512,2024-09-02,Customer_202,Headphones,Electronics,4,2500,10000,1023.14,Delhi,Card
+ORD0513,2024-01-18,Customer_76,Printer,Electronics,1,12000,12000,3069.87,Mumbai,Cash
+ORD0514,2024-03-28,Customer_228,Table,Furniture,1,6000,6000,577.94,Chennai,Card
+ORD0515,2024-02-17,Customer_87,Mouse,Electronics,5,700,3500,1005.21,Kolkata,UPI
+ORD0516,2024-08-10,Customer_41,Pen,Stationery,2,20,40,8.54,Mumbai,UPI
+ORD0517,2024-07-28,Customer_179,Notebook,Stationery,2,80,160,47.1,Bengaluru,Cash
+ORD0518,2024-07-20,Customer_147,Table,Furniture,2,6000,12000,1213.22,Kolkata,Card
+ORD0519,2024-02-14,Customer_76,Laptop,Electronics,3,55000,165000,13338.51,Kolkata,Card
+ORD0520,2024-11-22,Customer_75,Mouse,Electronics,1,700,700,87.87,Pune,Net Banking
+ORD0521,2024-08-29,Customer_126,Mouse,Electronics,3,700,2100,530.61,Bengaluru,UPI
+ORD0522,2024-07-14,Customer_95,Headphones,Electronics,4,2500,10000,1206.74,Nagpur,Net Banking
+ORD0523,2024-05-14,Customer_58,Laptop,Electronics,3,55000,165000,29162.58,Bengaluru,UPI
+ORD0524,2024-06-25,Customer_207,Keyboard,Electronics,1,1200,1200,118.63,Chennai,Card
+ORD0525,2024-09-24,Customer_108,Headphones,Electronics,1,2500,2500,662.44,Kolkata,Card
+ORD0526,2024-01-18,Customer_129,Printer,Electronics,3,12000,36000,3505.32,Nagpur,UPI
+ORD0527,2024-03-26,Customer_249,Printer,Electronics,2,12000,24000,6931.04,Delhi,Card
+ORD0528,2024-12-15,Customer_112,Keyboard,Electronics,1,1200,1200,207.77,Delhi,Card
+ORD0529,2024-02-04,Customer_23,Bottle,Accessories,3,300,900,135.31,Chennai,Net Banking
+ORD0530,2024-09-23,Customer_118,Headphones,Electronics,3,2500,7500,2013.43,Mumbai,Net Banking
+ORD0531,2024-10-17,Customer_151,Mouse,Electronics,4,700,2800,316.18,Pune,UPI
+ORD0532,2024-10-01,Customer_226,Bottle,Accessories,1,300,300,75.86,Hyderabad,Net Banking
+ORD0533,2024-10-19,Customer_156,Table,Furniture,4,6000,24000,5377.28,Kolkata,UPI
+ORD0534,2024-11-12,Customer_156,Keyboard,Electronics,3,1200,3600,607.16,Chennai,UPI
+ORD0535,2024-01-26,Customer_191,Pen,Stationery,3,20,60,13.91,Kolkata,Cash
+ORD0536,2024-06-04,Customer_80,Notebook,Stationery,1,80,80,12.35,Bengaluru,Net Banking
+ORD0537,2024-08-14,Customer_199,Mouse,Electronics,2,700,1400,153.39,Hyderabad,Cash
+ORD0538,2024-04-06,Customer_114,Pen,Stationery,5,20,100,22.2,Delhi,Net Banking
+ORD0539,2024-01-29,Customer_132,Printer,Electronics,5,12000,60000,16246.89,Nagpur,UPI
+ORD0540,2024-09-25,Customer_226,Table,Furniture,5,6000,30000,5062.34,Mumbai,Card
+ORD0541,2024-05-07,Customer_9,Chair,Furniture,2,3500,7000,1848.94,Kolkata,UPI
+ORD0542,2024-08-25,Customer_130,Notebook,Stationery,2,80,160,22.44,Chennai,UPI
+ORD0543,2024-10-31,Customer_115,Laptop,Electronics,2,55000,110000,17813.7,Nagpur,Net Banking
+ORD0544,2024-03-24,Customer_215,Bottle,Accessories,5,300,1500,235.42,Bengaluru,UPI
+ORD0545,2024-03-24,Customer_219,Table,Furniture,1,6000,6000,990.27,Delhi,Card
+ORD0546,2024-07-28,Customer_132,Chair,Furniture,2,3500,7000,974.39,Mumbai,UPI
+ORD0547,2024-11-03,Customer_206,Printer,Electronics,2,12000,24000,5338.12,Mumbai,Card
+ORD0548,2024-06-05,Customer_183,Table,Furniture,5,6000,30000,7713.56,Bengaluru,Net Banking
+ORD0549,2024-04-21,Customer_120,Pen,Stationery,3,20,60,10.86,Bengaluru,Net Banking
+ORD0550,2024-12-05,Customer_248,Bottle,Accessories,1,300,300,24.48,Hyderabad,Cash
+ORD0551,2024-06-21,Customer_71,Table,Furniture,1,6000,6000,1115.89,Hyderabad,Cash
+ORD0552,2024-09-21,Customer_196,Table,Furniture,3,6000,18000,2185.91,Delhi,UPI
+ORD0553,2024-12-14,Customer_36,Bottle,Accessories,4,300,1200,270.38,Mumbai,Net Banking
+ORD0554,2024-07-26,Customer_100,Table,Furniture,3,6000,18000,5031.37,Mumbai,Card
+ORD0555,2024-11-22,Customer_201,Notebook,Stationery,2,80,160,36.96,Kolkata,Cash
+ORD0556,2024-12-02,Customer_225,Headphones,Electronics,3,2500,7500,1994.94,Nagpur,Cash
+ORD0557,2024-05-12,Customer_186,Mouse,Electronics,4,700,2800,302.81,Nagpur,Cash
+ORD0558,2024-06-06,Customer_108,Mouse,Electronics,2,700,1400,221.43,Hyderabad,Cash
+ORD0559,2024-03-01,Customer_121,Table,Furniture,5,6000,30000,4340.74,Mumbai,UPI
+ORD0560,2024-12-14,Customer_98,Printer,Electronics,2,12000,24000,4562.52,Bengaluru,Net Banking
+ORD0561,2024-04-12,Customer_88,Laptop,Electronics,2,55000,110000,12124.24,Chennai,Net Banking
+ORD0562,2024-04-02,Customer_200,Keyboard,Electronics,3,1200,3600,971.02,Pune,Net Banking
+ORD0563,2024-01-30,Customer_2,Notebook,Stationery,2,80,160,23.83,Kolkata,Cash
+ORD0564,2024-03-22,Customer_126,Chair,Furniture,2,3500,7000,1447.47,Pune,Card
+ORD0565,2024-07-25,Customer_110,Bottle,Accessories,4,300,1200,263.24,Kolkata,Net Banking
+ORD0566,2024-07-10,Customer_244,Laptop,Electronics,1,55000,55000,10858.77,Mumbai,Cash
+ORD0567,2024-01-03,Customer_161,Headphones,Electronics,2,2500,5000,419.71,Delhi,Card
+ORD0568,2024-07-15,Customer_129,Notebook,Stationery,3,80,240,26.01,Bengaluru,Card
+ORD0569,2024-05-28,Customer_117,Mouse,Electronics,1,700,700,101.92,Hyderabad,Net Banking
+ORD0570,2024-09-07,Customer_92,Keyboard,Electronics,3,1200,3600,1076.94,Delhi,Card
+ORD0571,2024-03-08,Customer_55,Pen,Stationery,1,20,20,2.61,Mumbai,Card
+ORD0572,2024-01-20,Customer_97,Mouse,Electronics,3,700,2100,496.53,Bengaluru,UPI
+ORD0573,2024-11-30,Customer_215,Bottle,Accessories,1,300,300,67.69,Mumbai,UPI
+ORD0574,2024-03-04,Customer_141,Mouse,Electronics,4,700,2800,497.7,Bengaluru,Net Banking
+ORD0575,2024-11-18,Customer_3,Keyboard,Electronics,2,1200,2400,559.06,Bengaluru,Net Banking
+ORD0576,2024-11-06,Customer_180,Mouse,Electronics,5,700,3500,487.88,Nagpur,Net Banking
+ORD0577,2024-03-01,Customer_73,Mouse,Electronics,5,700,3500,833.45,Pune,UPI
+ORD0578,2024-05-14,Customer_213,Printer,Electronics,2,12000,24000,5135.53,Delhi,Cash
+ORD0579,2024-10-07,Customer_128,Pen,Stationery,3,20,60,6.92,Delhi,Net Banking
+ORD0580,2024-12-09,Customer_23,Notebook,Stationery,2,80,160,12.9,Pune,Net Banking
+ORD0581,2024-02-08,Customer_186,Keyboard,Electronics,1,1200,1200,301.79,Pune,Cash
+ORD0582,2024-05-31,Customer_68,Chair,Furniture,4,3500,14000,4165.09,Kolkata,UPI
+ORD0583,2024-05-28,Customer_93,Mouse,Electronics,2,700,1400,381.24,Hyderabad,Net Banking
+ORD0584,2024-01-24,Customer_3,Mouse,Electronics,1,700,700,187.09,Nagpur,Card
+ORD0585,2024-11-14,Customer_69,Notebook,Stationery,3,80,240,66.43,Pune,Cash
+ORD0586,2024-07-23,Customer_247,Notebook,Stationery,2,80,160,16.81,Kolkata,Cash
+ORD0587,2024-11-28,Customer_227,Pen,Stationery,4,20,80,20.48,Nagpur,UPI
+ORD0588,2024-03-22,Customer_27,Keyboard,Electronics,1,1200,1200,355.13,Chennai,Net Banking
+ORD0589,2024-07-13,Customer_200,Bottle,Accessories,4,300,1200,143.85,Hyderabad,UPI
+ORD0590,2024-02-27,Customer_228,Keyboard,Electronics,4,1200,4800,1355.94,Chennai,Net Banking
+ORD0591,2024-06-09,Customer_4,Laptop,Electronics,1,55000,55000,7565.52,Delhi,Cash
+ORD0592,2024-11-12,Customer_25,Headphones,Electronics,5,2500,12500,2892.66,Chennai,Card
+ORD0593,2024-11-24,Customer_99,Printer,Electronics,3,12000,36000,8136.59,Nagpur,UPI
+ORD0594,2024-08-28,Customer_219,Laptop,Electronics,2,55000,110000,21034.74,Kolkata,Card
+ORD0595,2024-06-18,Customer_249,Mouse,Electronics,4,700,2800,421.51,Bengaluru,UPI
+ORD0596,2024-07-12,Customer_104,Headphones,Electronics,2,2500,5000,1005.55,Delhi,UPI
+ORD0597,2024-08-17,Customer_23,Printer,Electronics,4,12000,48000,12301.32,Kolkata,Net Banking
+ORD0598,2024-11-30,Customer_5,Notebook,Stationery,1,80,80,23.66,Pune,Net Banking
+ORD0599,2024-01-01,Customer_212,Pen,Stationery,1,20,20,4.05,Pune,Cash
+ORD0600,2024-12-09,Customer_117,Headphones,Electronics,5,2500,12500,1568.84,Hyderabad,Cash
+ORD0601,2024-06-18,Customer_144,Laptop,Electronics,2,55000,110000,29232.48,Kolkata,Cash
+ORD0602,2024-12-03,Customer_57,Printer,Electronics,1,12000,12000,1217.23,Mumbai,Cash
+ORD0603,2024-07-10,Customer_180,Notebook,Stationery,3,80,240,48.12,Pune,UPI
+ORD0604,2024-07-28,Customer_28,Keyboard,Electronics,4,1200,4800,532.31,Bengaluru,Card
+ORD0605,2024-07-20,Customer_56,Chair,Furniture,1,3500,3500,996.27,Kolkata,Card
+ORD0606,2024-01-24,Customer_238,Notebook,Stationery,1,80,80,19.73,Pune,Net Banking
+ORD0607,2024-03-09,Customer_247,Printer,Electronics,5,12000,60000,17421.71,Kolkata,UPI
+ORD0608,2024-08-09,Customer_215,Headphones,Electronics,1,2500,2500,504.27,Kolkata,Card
+ORD0609,2024-03-06,Customer_27,Bottle,Accessories,2,300,600,144.43,Chennai,Cash
+ORD0610,2024-11-07,Customer_235,Headphones,Electronics,4,2500,10000,1721.06,Delhi,Cash
+ORD0611,2024-08-19,Customer_207,Pen,Stationery,3,20,60,17.61,Nagpur,Card
+ORD0612,2024-09-19,Customer_77,Pen,Stationery,5,20,100,23.4,Hyderabad,Card
+ORD0613,2024-05-28,Customer_176,Chair,Furniture,2,3500,7000,1521.22,Hyderabad,Card
+ORD0614,2024-11-22,Customer_83,Keyboard,Electronics,5,1200,6000,1196.09,Pune,Cash
+ORD0615,2024-12-07,Customer_182,Headphones,Electronics,4,2500,10000,2082.17,Chennai,Cash
+ORD0616,2024-01-13,Customer_98,Pen,Stationery,1,20,20,3.9,Nagpur,UPI
+ORD0617,2024-03-23,Customer_74,Laptop,Electronics,2,55000,110000,15260.87,Bengaluru,Card
+ORD0618,2024-10-04,Customer_9,Laptop,Electronics,3,55000,165000,20605.23,Hyderabad,Net Banking
+ORD0619,2024-10-14,Customer_222,Mouse,Electronics,5,700,3500,948.39,Delhi,Net Banking
+ORD0620,2024-12-22,Customer_74,Chair,Furniture,5,3500,17500,4419.58,Mumbai,Net Banking
+ORD0621,2024-12-16,Customer_81,Pen,Stationery,4,20,80,23.24,Mumbai,UPI
+ORD0622,2024-08-14,Customer_213,Table,Furniture,2,6000,12000,2598.28,Delhi,Cash
+ORD0623,2024-04-10,Customer_199,Bottle,Accessories,5,300,1500,363.69,Delhi,Cash
+ORD0624,2024-02-08,Customer_48,Printer,Electronics,2,12000,24000,7112.63,Nagpur,UPI
+ORD0625,2024-10-11,Customer_68,Pen,Stationery,1,20,20,3.49,Nagpur,Card
+ORD0626,2024-08-26,Customer_182,Bottle,Accessories,3,300,900,73.12,Nagpur,UPI
+ORD0627,2024-11-16,Customer_158,Keyboard,Electronics,3,1200,3600,760.73,Bengaluru,Net Banking
+ORD0628,2024-12-28,Customer_82,Bottle,Accessories,5,300,1500,238.17,Delhi,Card
+ORD0629,2024-03-22,Customer_107,Headphones,Electronics,1,2500,2500,632.44,Chennai,UPI
+ORD0630,2024-12-05,Customer_85,Notebook,Stationery,2,80,160,43.9,Hyderabad,Cash
+ORD0631,2024-11-12,Customer_136,Table,Furniture,2,6000,12000,3468.81,Kolkata,UPI
+ORD0632,2024-11-24,Customer_158,Mouse,Electronics,3,700,2100,373.9,Delhi,UPI
+ORD0633,2024-02-28,Customer_99,Notebook,Stationery,4,80,320,90.08,Bengaluru,Cash
+ORD0634,2024-07-10,Customer_132,Laptop,Electronics,5,55000,275000,71737.6,Kolkata,Net Banking
+ORD0635,2024-04-08,Customer_83,Laptop,Electronics,3,55000,165000,45807.62,Pune,UPI
+ORD0636,2024-11-16,Customer_17,Keyboard,Electronics,5,1200,6000,1183.83,Delhi,Card
+ORD0637,2024-12-25,Customer_225,Pen,Stationery,1,20,20,2.5,Chennai,UPI
+ORD0638,2024-06-18,Customer_10,Keyboard,Electronics,1,1200,1200,217.24,Pune,UPI
+ORD0639,2024-10-12,Customer_19,Laptop,Electronics,2,55000,110000,28020.0,Delhi,Cash
+ORD0640,2024-07-26,Customer_111,Pen,Stationery,4,20,80,14.34,Hyderabad,UPI
+ORD0641,2024-11-24,Customer_185,Pen,Stationery,1,20,20,3.95,Pune,UPI
+ORD0642,2024-02-24,Customer_75,Mouse,Electronics,3,700,2100,596.76,Bengaluru,UPI
+ORD0643,2024-12-04,Customer_8,Table,Furniture,4,6000,24000,3933.86,Kolkata,Card
+ORD0644,2024-07-19,Customer_204,Headphones,Electronics,2,2500,5000,550.02,Bengaluru,Card
+ORD0645,2024-01-06,Customer_142,Table,Furniture,3,6000,18000,5231.27,Nagpur,UPI
+ORD0646,2024-07-20,Customer_138,Laptop,Electronics,1,55000,55000,11329.89,Pune,Cash
+ORD0647,2024-11-26,Customer_218,Chair,Furniture,3,3500,10500,1329.11,Nagpur,Card
+ORD0648,2024-05-09,Customer_50,Keyboard,Electronics,2,1200,2400,517.72,Pune,Card
+ORD0649,2024-10-08,Customer_119,Bottle,Accessories,1,300,300,80.19,Pune,Cash
+ORD0650,2024-10-24,Customer_125,Mouse,Electronics,3,700,2100,213.37,Hyderabad,Cash
+ORD0651,2024-11-13,Customer_18,Keyboard,Electronics,2,1200,2400,244.82,Delhi,Cash
+ORD0652,2024-12-03,Customer_79,Printer,Electronics,4,12000,48000,7307.33,Nagpur,Cash
+ORD0653,2024-06-09,Customer_64,Notebook,Stationery,4,80,320,37.47,Delhi,Net Banking
+ORD0654,2024-06-18,Customer_225,Table,Furniture,3,6000,18000,1971.85,Kolkata,Net Banking
+ORD0655,2024-09-06,Customer_142,Printer,Electronics,3,12000,36000,9016.15,Pune,Card
+ORD0656,2024-03-12,Customer_229,Bottle,Accessories,1,300,300,79.56,Delhi,Cash
+ORD0657,2024-09-16,Customer_162,Mouse,Electronics,1,700,700,193.38,Mumbai,Net Banking
+ORD0658,2024-10-09,Customer_67,Bottle,Accessories,2,300,600,167.63,Kolkata,Card
+ORD0659,2024-10-28,Customer_188,Notebook,Stationery,4,80,320,41.32,Bengaluru,Card
+ORD0660,2024-07-22,Customer_94,Printer,Electronics,5,12000,60000,11537.44,Mumbai,Card
+ORD0661,2024-03-12,Customer_115,Bottle,Accessories,2,300,600,147.95,Nagpur,Card
+ORD0662,2024-03-15,Customer_189,Bottle,Accessories,5,300,1500,337.61,Kolkata,Cash
+ORD0663,2024-04-28,Customer_17,Laptop,Electronics,2,55000,110000,27227.63,Bengaluru,Cash
+ORD0664,2024-09-22,Customer_233,Chair,Furniture,1,3500,3500,794.81,Hyderabad,Net Banking
+ORD0665,2024-01-21,Customer_167,Printer,Electronics,4,12000,48000,13149.19,Hyderabad,UPI
+ORD0666,2024-05-14,Customer_149,Headphones,Electronics,3,2500,7500,1977.54,Nagpur,Net Banking
+ORD0667,2024-02-09,Customer_133,Pen,Stationery,3,20,60,12.56,Bengaluru,Net Banking
+ORD0668,2024-06-25,Customer_125,Chair,Furniture,5,3500,17500,2962.49,Kolkata,UPI
+ORD0669,2024-04-27,Customer_20,Headphones,Electronics,2,2500,5000,883.89,Bengaluru,Card
+ORD0670,2024-11-04,Customer_184,Keyboard,Electronics,2,1200,2400,275.08,Pune,Card
+ORD0671,2024-09-03,Customer_173,Pen,Stationery,3,20,60,14.31,Kolkata,Net Banking
+ORD0672,2024-07-29,Customer_6,Chair,Furniture,5,3500,17500,2020.8,Delhi,UPI
+ORD0673,2024-03-09,Customer_162,Keyboard,Electronics,5,1200,6000,1261.9,Mumbai,Card
+ORD0674,2024-04-02,Customer_133,Laptop,Electronics,2,55000,110000,15049.88,Chennai,UPI
+ORD0675,2024-11-06,Customer_121,Table,Furniture,1,6000,6000,765.9,Kolkata,Card
+ORD0676,2024-10-25,Customer_211,Chair,Furniture,4,3500,14000,2970.58,Nagpur,Cash
+ORD0677,2024-11-01,Customer_152,Keyboard,Electronics,3,1200,3600,1018.5,Pune,Card
+ORD0678,2024-01-09,Customer_52,Pen,Stationery,4,20,80,8.73,Chennai,Card
+ORD0679,2024-11-10,Customer_154,Bottle,Accessories,1,300,300,35.71,Mumbai,UPI
+ORD0680,2024-11-04,Customer_139,Mouse,Electronics,4,700,2800,630.19,Mumbai,Net Banking
+ORD0681,2024-01-23,Customer_179,Headphones,Electronics,4,2500,10000,1614.83,Chennai,Card
+ORD0682,2024-12-22,Customer_148,Printer,Electronics,4,12000,48000,7541.47,Pune,Net Banking
+ORD0683,2024-04-29,Customer_233,Keyboard,Electronics,3,1200,3600,665.9,Pune,Cash
+ORD0684,2024-04-06,Customer_2,Bottle,Accessories,5,300,1500,254.85,Mumbai,UPI
+ORD0685,2024-04-15,Customer_177,Headphones,Electronics,1,2500,2500,406.27,Hyderabad,Net Banking
+ORD0686,2024-11-29,Customer_150,Notebook,Stationery,1,80,80,9.12,Bengaluru,Cash
+ORD0687,2024-11-09,Customer_71,Headphones,Electronics,4,2500,10000,2042.27,Chennai,Card
+ORD0688,2024-09-04,Customer_46,Pen,Stationery,5,20,100,25.24,Hyderabad,Net Banking
+ORD0689,2024-12-27,Customer_102,Table,Furniture,3,6000,18000,3727.5,Nagpur,UPI
+ORD0690,2024-03-23,Customer_26,Chair,Furniture,4,3500,14000,3531.98,Delhi,Net Banking
+ORD0691,2024-12-16,Customer_181,Notebook,Stationery,5,80,400,86.03,Mumbai,Card
+ORD0692,2024-03-15,Customer_121,Pen,Stationery,1,20,20,5.14,Chennai,UPI
+ORD0693,2024-02-10,Customer_156,Mouse,Electronics,3,700,2100,270.46,Mumbai,Net Banking
+ORD0694,2024-05-26,Customer_183,Pen,Stationery,5,20,100,22.44,Mumbai,Card
+ORD0695,2024-12-02,Customer_239,Printer,Electronics,4,12000,48000,3953.1,Bengaluru,Card
+ORD0696,2024-12-23,Customer_60,Laptop,Electronics,5,55000,275000,52888.14,Nagpur,UPI
+ORD0697,2024-03-21,Customer_23,Notebook,Stationery,2,80,160,35.86,Bengaluru,Net Banking
+ORD0698,2024-04-12,Customer_133,Notebook,Stationery,4,80,320,54.14,Mumbai,UPI
+ORD0699,2024-10-13,Customer_235,Mouse,Electronics,5,700,3500,499.06,Hyderabad,Cash
+ORD0700,2024-04-09,Customer_117,Table,Furniture,2,6000,12000,2560.8,Chennai,UPI
+ORD0701,2024-02-24,Customer_144,Table,Furniture,2,6000,12000,2034.84,Pune,Cash
+ORD0702,2024-05-11,Customer_225,Notebook,Stationery,1,80,80,20.53,Bengaluru,Net Banking
+ORD0703,2024-05-04,Customer_194,Pen,Stationery,5,20,100,18.64,Hyderabad,Net Banking
+ORD0704,2024-09-03,Customer_30,Printer,Electronics,5,12000,60000,16178.71,Bengaluru,UPI
+ORD0705,2024-04-27,Customer_205,Pen,Stationery,2,20,40,9.16,Hyderabad,Net Banking
+ORD0706,2024-12-24,Customer_214,Notebook,Stationery,5,80,400,79.14,Bengaluru,Card
+ORD0707,2024-06-24,Customer_20,Table,Furniture,1,6000,6000,1006.59,Nagpur,Net Banking
+ORD0708,2024-10-20,Customer_69,Notebook,Stationery,3,80,240,30.74,Nagpur,Card
+ORD0709,2024-05-03,Customer_224,Printer,Electronics,2,12000,24000,3160.07,Bengaluru,Card
+ORD0710,2024-11-12,Customer_92,Chair,Furniture,2,3500,7000,1845.81,Nagpur,UPI
+ORD0711,2024-12-05,Customer_127,Mouse,Electronics,1,700,700,160.08,Mumbai,UPI
+ORD0712,2024-09-09,Customer_230,Printer,Electronics,3,12000,36000,7795.69,Bengaluru,Net Banking
+ORD0713,2024-04-23,Customer_193,Keyboard,Electronics,5,1200,6000,849.95,Nagpur,UPI
+ORD0714,2024-10-03,Customer_9,Headphones,Electronics,4,2500,10000,1852.3,Hyderabad,Net Banking
+ORD0715,2024-12-23,Customer_133,Keyboard,Electronics,4,1200,4800,1415.19,Kolkata,Cash
+ORD0716,2024-07-13,Customer_149,Laptop,Electronics,1,55000,55000,12556.65,Pune,Cash
+ORD0717,2024-04-05,Customer_141,Notebook,Stationery,5,80,400,107.84,Bengaluru,Card
+ORD0718,2024-06-24,Customer_94,Table,Furniture,4,6000,24000,6981.02,Nagpur,Net Banking
+ORD0719,2024-07-09,Customer_94,Pen,Stationery,2,20,40,6.89,Chennai,Cash
+ORD0720,2024-10-21,Customer_176,Printer,Electronics,2,12000,24000,4937.04,Delhi,UPI
+ORD0721,2024-07-14,Customer_51,Table,Furniture,2,6000,12000,2426.1,Nagpur,Card
+ORD0722,2024-09-12,Customer_35,Printer,Electronics,1,12000,12000,1426.24,Hyderabad,Net Banking
+ORD0723,2024-10-17,Customer_13,Table,Furniture,3,6000,18000,3666.07,Chennai,UPI
+ORD0724,2024-05-10,Customer_122,Keyboard,Electronics,1,1200,1200,152.88,Pune,Net Banking
+ORD0725,2024-10-13,Customer_143,Notebook,Stationery,3,80,240,38.26,Bengaluru,Cash
+ORD0726,2024-12-13,Customer_247,Laptop,Electronics,4,55000,220000,23467.89,Delhi,Card
+ORD0727,2024-09-18,Customer_125,Table,Furniture,3,6000,18000,2727.36,Kolkata,UPI
+ORD0728,2024-11-19,Customer_245,Pen,Stationery,5,20,100,14.3,Nagpur,Card
+ORD0729,2024-10-19,Customer_104,Notebook,Stationery,4,80,320,70.04,Pune,UPI
+ORD0730,2024-06-11,Customer_168,Keyboard,Electronics,3,1200,3600,468.75,Bengaluru,Cash
+ORD0731,2024-08-15,Customer_200,Bottle,Accessories,4,300,1200,167.61,Hyderabad,Net Banking
+ORD0732,2024-01-12,Customer_33,Pen,Stationery,2,20,40,4.82,Delhi,Cash
+ORD0733,2024-02-22,Customer_25,Mouse,Electronics,2,700,1400,163.41,Pune,Net Banking
+ORD0734,2024-07-22,Customer_135,Headphones,Electronics,1,2500,2500,214.5,Pune,UPI
+ORD0735,2024-12-01,Customer_239,Table,Furniture,5,6000,30000,3424.81,Chennai,Cash
+ORD0736,2024-08-14,Customer_161,Chair,Furniture,2,3500,7000,1695.89,Nagpur,Card
+ORD0737,2024-12-05,Customer_92,Headphones,Electronics,2,2500,5000,431.43,Hyderabad,Net Banking
+ORD0738,2024-10-07,Customer_114,Printer,Electronics,5,12000,60000,17140.12,Nagpur,Card
+ORD0739,2024-11-21,Customer_225,Bottle,Accessories,5,300,1500,270.66,Chennai,Cash
+ORD0740,2024-02-15,Customer_114,Notebook,Stationery,4,80,320,63.59,Bengaluru,Cash
+ORD0741,2024-01-06,Customer_1,Pen,Stationery,3,20,60,6.86,Nagpur,Cash
+ORD0742,2024-12-18,Customer_237,Table,Furniture,4,6000,24000,4745.32,Kolkata,Net Banking
+ORD0743,2024-05-29,Customer_153,Table,Furniture,1,6000,6000,1490.95,Delhi,UPI
+ORD0744,2024-10-14,Customer_112,Headphones,Electronics,3,2500,7500,911.14,Chennai,Card
+ORD0745,2024-04-22,Customer_68,Keyboard,Electronics,4,1200,4800,1258.82,Pune,Net Banking
+ORD0746,2024-11-09,Customer_207,Chair,Furniture,5,3500,17500,4343.47,Bengaluru,Cash
+ORD0747,2024-02-05,Customer_47,Headphones,Electronics,3,2500,7500,1281.29,Nagpur,Cash
+ORD0748,2024-05-19,Customer_180,Mouse,Electronics,4,700,2800,604.52,Kolkata,Card
+ORD0749,2024-09-30,Customer_6,Notebook,Stationery,1,80,80,9.08,Nagpur,UPI
+ORD0750,2024-08-12,Customer_187,Table,Furniture,3,6000,18000,1935.16,Mumbai,Card
+ORD0751,2024-04-21,Customer_88,Mouse,Electronics,2,700,1400,116.54,Chennai,Cash
+ORD0752,2024-01-17,Customer_85,Printer,Electronics,3,12000,36000,6552.38,Pune,Card
+ORD0753,2024-02-06,Customer_140,Laptop,Electronics,3,55000,165000,41356.2,Kolkata,Card
+ORD0754,2024-01-07,Customer_32,Chair,Furniture,3,3500,10500,2727.85,Delhi,Net Banking
+ORD0755,2024-01-18,Customer_51,Printer,Electronics,2,12000,24000,5814.63,Kolkata,UPI
+ORD0756,2024-12-14,Customer_247,Headphones,Electronics,2,2500,5000,920.11,Bengaluru,Cash
+ORD0757,2024-10-08,Customer_134,Keyboard,Electronics,1,1200,1200,292.61,Pune,Cash
+ORD0758,2024-01-27,Customer_222,Printer,Electronics,3,12000,36000,4453.89,Delhi,UPI
+ORD0759,2024-03-26,Customer_204,Chair,Furniture,4,3500,14000,2119.5,Bengaluru,UPI
+ORD0760,2024-01-22,Customer_149,Pen,Stationery,2,20,40,3.28,Kolkata,Card
+ORD0761,2024-09-12,Customer_24,Notebook,Stationery,1,80,80,10.78,Hyderabad,UPI
+ORD0762,2024-12-25,Customer_138,Laptop,Electronics,3,55000,165000,36598.07,Pune,Card
+ORD0763,2024-10-12,Customer_202,Printer,Electronics,2,12000,24000,3592.38,Hyderabad,Net Banking
+ORD0764,2024-07-02,Customer_186,Chair,Furniture,1,3500,3500,810.72,Nagpur,Cash
+ORD0765,2024-10-13,Customer_76,Laptop,Electronics,4,55000,220000,51800.7,Kolkata,Card
+ORD0766,2024-06-14,Customer_188,Bottle,Accessories,2,300,600,119.76,Kolkata,Cash
+ORD0767,2024-09-28,Customer_40,Bottle,Accessories,5,300,1500,172.91,Kolkata,Cash
+ORD0768,2024-01-01,Customer_199,Table,Furniture,5,6000,30000,4822.94,Chennai,Card
+ORD0769,2024-11-13,Customer_62,Laptop,Electronics,5,55000,275000,73838.17,Hyderabad,UPI
+ORD0770,2024-12-15,Customer_128,Headphones,Electronics,4,2500,10000,1217.71,Nagpur,Cash
+ORD0771,2024-02-26,Customer_25,Notebook,Stationery,4,80,320,70.72,Pune,UPI
+ORD0772,2024-04-13,Customer_28,Keyboard,Electronics,2,1200,2400,653.2,Kolkata,Card
+ORD0773,2024-07-17,Customer_169,Mouse,Electronics,1,700,700,143.94,Kolkata,Cash
+ORD0774,2024-02-06,Customer_4,Laptop,Electronics,3,55000,165000,21212.24,Delhi,Net Banking
+ORD0775,2024-02-01,Customer_93,Mouse,Electronics,4,700,2800,717.43,Chennai,Cash
+ORD0776,2024-01-21,Customer_188,Laptop,Electronics,5,55000,275000,38081.85,Pune,Cash
+ORD0777,2024-02-19,Customer_26,Mouse,Electronics,2,700,1400,407.86,Delhi,Net Banking
+ORD0778,2024-05-07,Customer_146,Chair,Furniture,2,3500,7000,1370.34,Nagpur,Net Banking
+ORD0779,2024-08-22,Customer_180,Mouse,Electronics,5,700,3500,555.63,Chennai,UPI
+ORD0780,2024-09-15,Customer_87,Keyboard,Electronics,2,1200,2400,482.38,Nagpur,Net Banking
+ORD0781,2024-06-15,Customer_217,Notebook,Stationery,3,80,240,48.24,Hyderabad,Net Banking
+ORD0782,2024-10-15,Customer_140,Pen,Stationery,3,20,60,12.83,Delhi,Net Banking
+ORD0783,2024-08-19,Customer_115,Headphones,Electronics,3,2500,7500,1194.01,Chennai,UPI
+ORD0784,2024-09-22,Customer_35,Laptop,Electronics,3,55000,165000,34826.19,Bengaluru,UPI
+ORD0785,2024-06-10,Customer_6,Table,Furniture,2,6000,12000,1527.13,Bengaluru,Card
+ORD0786,2024-03-20,Customer_36,Mouse,Electronics,1,700,700,126.9,Bengaluru,Cash
+ORD0787,2024-06-02,Customer_24,Bottle,Accessories,2,300,600,78.76,Chennai,Card
+ORD0788,2024-03-29,Customer_125,Mouse,Electronics,3,700,2100,534.32,Pune,Cash
+ORD0789,2024-01-29,Customer_236,Laptop,Electronics,5,55000,275000,45083.54,Hyderabad,Cash
+ORD0790,2024-03-02,Customer_223,Pen,Stationery,4,20,80,22.77,Delhi,UPI
+ORD0791,2024-01-22,Customer_82,Pen,Stationery,1,20,20,2.94,Nagpur,Cash
+ORD0792,2024-12-10,Customer_188,Headphones,Electronics,2,2500,5000,568.52,Chennai,Net Banking
+ORD0793,2024-04-23,Customer_111,Bottle,Accessories,5,300,1500,286.56,Bengaluru,Net Banking
+ORD0794,2024-08-31,Customer_147,Keyboard,Electronics,2,1200,2400,369.5,Mumbai,Net Banking
+ORD0795,2024-08-10,Customer_199,Table,Furniture,1,6000,6000,1006.06,Nagpur,Card
+ORD0796,2024-07-21,Customer_167,Printer,Electronics,5,12000,60000,7415.03,Delhi,Card
+ORD0797,2024-08-08,Customer_83,Chair,Furniture,1,3500,3500,485.02,Pune,UPI
+ORD0798,2024-04-07,Customer_83,Pen,Stationery,4,20,80,12.83,Hyderabad,UPI
+ORD0799,2024-11-11,Customer_211,Table,Furniture,2,6000,12000,3567.4,Kolkata,Card
+ORD0800,2024-04-29,Customer_52,Printer,Electronics,1,12000,12000,3399.92,Hyderabad,Card
+ORD0801,2024-05-04,Customer_243,Mouse,Electronics,1,700,700,169.9,Nagpur,Cash
+ORD0802,2024-02-26,Customer_79,Laptop,Electronics,3,55000,165000,38384.77,Kolkata,Net Banking
+ORD0803,2024-10-02,Customer_55,Laptop,Electronics,3,55000,165000,20787.05,Delhi,Cash
+ORD0804,2024-03-13,Customer_178,Headphones,Electronics,4,2500,10000,2170.69,Mumbai,Net Banking
+ORD0805,2024-03-28,Customer_16,Bottle,Accessories,5,300,1500,134.35,Bengaluru,Card
+ORD0806,2024-12-01,Customer_242,Bottle,Accessories,3,300,900,82.51,Mumbai,UPI
+ORD0807,2024-12-03,Customer_93,Pen,Stationery,3,20,60,13.55,Pune,UPI
+ORD0808,2024-07-13,Customer_131,Table,Furniture,4,6000,24000,3140.57,Pune,Cash
+ORD0809,2024-04-05,Customer_51,Printer,Electronics,5,12000,60000,11816.6,Kolkata,UPI
+ORD0810,2024-06-05,Customer_86,Laptop,Electronics,2,55000,110000,31118.94,Kolkata,Net Banking
+ORD0811,2024-06-29,Customer_91,Keyboard,Electronics,1,1200,1200,187.55,Bengaluru,Card
+ORD0812,2024-11-16,Customer_66,Headphones,Electronics,3,2500,7500,1939.62,Chennai,UPI
+ORD0813,2024-06-23,Customer_230,Headphones,Electronics,3,2500,7500,972.21,Chennai,Card
+ORD0814,2024-12-13,Customer_157,Mouse,Electronics,4,700,2800,544.76,Delhi,Net Banking
+ORD0815,2024-06-08,Customer_233,Chair,Furniture,5,3500,17500,1988.08,Hyderabad,Net Banking
+ORD0816,2024-03-11,Customer_149,Headphones,Electronics,2,2500,5000,627.43,Delhi,Card
+ORD0817,2024-08-08,Customer_233,Table,Furniture,5,6000,30000,8403.11,Nagpur,Card
+ORD0818,2024-03-01,Customer_48,Notebook,Stationery,1,80,80,16.21,Hyderabad,Card
+ORD0819,2024-07-30,Customer_247,Laptop,Electronics,3,55000,165000,45148.79,Chennai,Cash
+ORD0820,2024-04-06,Customer_28,Printer,Electronics,3,12000,36000,4083.5,Nagpur,Card
+ORD0821,2024-11-06,Customer_146,Laptop,Electronics,5,55000,275000,59325.26,Delhi,Card
+ORD0822,2024-12-18,Customer_200,Chair,Furniture,1,3500,3500,556.63,Kolkata,Card
+ORD0823,2024-11-28,Customer_96,Headphones,Electronics,5,2500,12500,2289.1,Nagpur,Net Banking
+ORD0824,2024-04-08,Customer_58,Printer,Electronics,4,12000,48000,5292.13,Mumbai,Net Banking
+ORD0825,2024-04-23,Customer_191,Laptop,Electronics,3,55000,165000,47692.19,Delhi,Card
+ORD0826,2024-08-12,Customer_222,Mouse,Electronics,2,700,1400,397.55,Kolkata,Cash
+ORD0827,2024-01-22,Customer_156,Printer,Electronics,2,12000,24000,4177.49,Chennai,Cash
+ORD0828,2024-10-19,Customer_153,Pen,Stationery,5,20,100,28.66,Mumbai,UPI
+ORD0829,2024-01-22,Customer_225,Printer,Electronics,4,12000,48000,12573.23,Delhi,Net Banking
+ORD0830,2024-11-18,Customer_247,Laptop,Electronics,5,55000,275000,45437.57,Mumbai,Card
+ORD0831,2024-06-04,Customer_199,Table,Furniture,4,6000,24000,4021.65,Bengaluru,Net Banking
+ORD0832,2024-01-28,Customer_177,Keyboard,Electronics,4,1200,4800,694.91,Nagpur,Net Banking
+ORD0833,2024-02-27,Customer_47,Printer,Electronics,1,12000,12000,2867.79,Nagpur,Net Banking
+ORD0834,2024-04-01,Customer_117,Pen,Stationery,3,20,60,10.75,Delhi,Net Banking
+ORD0835,2024-11-28,Customer_233,Mouse,Electronics,3,700,2100,317.72,Nagpur,UPI
+ORD0836,2024-11-20,Customer_93,Mouse,Electronics,1,700,700,164.76,Pune,Net Banking
+ORD0837,2024-07-12,Customer_141,Headphones,Electronics,5,2500,12500,3611.82,Chennai,UPI
+ORD0838,2024-12-03,Customer_221,Keyboard,Electronics,3,1200,3600,735.87,Nagpur,Card
+ORD0839,2024-01-27,Customer_108,Keyboard,Electronics,2,1200,2400,598.11,Bengaluru,Cash
+ORD0840,2024-03-01,Customer_231,Printer,Electronics,3,12000,36000,7841.51,Nagpur,Card
+ORD0841,2024-01-07,Customer_118,Laptop,Electronics,5,55000,275000,68306.45,Kolkata,Net Banking
+ORD0842,2024-09-09,Customer_61,Headphones,Electronics,1,2500,2500,534.39,Delhi,Net Banking
+ORD0843,2024-11-03,Customer_154,Printer,Electronics,4,12000,48000,8506.2,Mumbai,Card
+ORD0844,2024-10-12,Customer_210,Headphones,Electronics,3,2500,7500,1622.61,Delhi,UPI
+ORD0845,2024-06-27,Customer_10,Keyboard,Electronics,2,1200,2400,221.07,Nagpur,UPI
+ORD0846,2024-02-14,Customer_13,Bottle,Accessories,5,300,1500,218.49,Pune,Net Banking
+ORD0847,2024-11-08,Customer_170,Keyboard,Electronics,2,1200,2400,546.86,Nagpur,Net Banking
+ORD0848,2024-02-17,Customer_197,Bottle,Accessories,3,300,900,256.43,Bengaluru,Cash
+ORD0849,2024-08-06,Customer_216,Notebook,Stationery,4,80,320,83.35,Pune,Cash
+ORD0850,2024-05-20,Customer_85,Printer,Electronics,2,12000,24000,2564.28,Chennai,Card
+ORD0851,2024-10-19,Customer_187,Chair,Furniture,5,3500,17500,1624.01,Pune,Net Banking
+ORD0852,2024-06-11,Customer_67,Bottle,Accessories,3,300,900,156.56,Hyderabad,Card
+ORD0853,2024-11-19,Customer_128,Bottle,Accessories,5,300,1500,283.81,Kolkata,Card
+ORD0854,2024-04-09,Customer_1,Bottle,Accessories,2,300,600,141.53,Pune,UPI
+ORD0855,2024-04-16,Customer_205,Printer,Electronics,1,12000,12000,2906.92,Chennai,Net Banking
+ORD0856,2024-11-22,Customer_55,Laptop,Electronics,3,55000,165000,25892.3,Mumbai,Card
+ORD0857,2024-06-06,Customer_77,Table,Furniture,3,6000,18000,4569.17,Hyderabad,UPI
+ORD0858,2024-10-18,Customer_158,Mouse,Electronics,3,700,2100,325.71,Mumbai,Card
+ORD0859,2024-12-10,Customer_123,Chair,Furniture,3,3500,10500,2766.14,Kolkata,UPI
+ORD0860,2024-08-23,Customer_229,Keyboard,Electronics,4,1200,4800,548.09,Hyderabad,Net Banking
+ORD0861,2024-06-02,Customer_145,Pen,Stationery,1,20,20,5.27,Hyderabad,UPI
+ORD0862,2024-06-30,Customer_17,Chair,Furniture,5,3500,17500,4039.15,Nagpur,Cash
+ORD0863,2024-11-16,Customer_137,Laptop,Electronics,3,55000,165000,48905.36,Nagpur,Net Banking
+ORD0864,2024-06-06,Customer_181,Keyboard,Electronics,5,1200,6000,634.23,Hyderabad,UPI
+ORD0865,2024-05-01,Customer_96,Table,Furniture,4,6000,24000,2378.29,Kolkata,Cash
+ORD0866,2024-02-27,Customer_96,Chair,Furniture,5,3500,17500,2563.93,Mumbai,Card
+ORD0867,2024-09-04,Customer_232,Mouse,Electronics,4,700,2800,535.69,Nagpur,Card
+ORD0868,2024-09-25,Customer_80,Notebook,Stationery,4,80,320,77.16,Hyderabad,Card
+ORD0869,2024-03-08,Customer_53,Mouse,Electronics,5,700,3500,801.07,Mumbai,Net Banking
+ORD0870,2024-06-08,Customer_239,Pen,Stationery,5,20,100,10.55,Mumbai,UPI
+ORD0871,2024-02-22,Customer_134,Notebook,Stationery,4,80,320,88.2,Bengaluru,UPI
+ORD0872,2024-04-17,Customer_83,Bottle,Accessories,3,300,900,198.49,Delhi,Card
+ORD0873,2024-08-13,Customer_172,Table,Furniture,3,6000,18000,3547.81,Pune,Cash
+ORD0874,2024-01-08,Customer_246,Keyboard,Electronics,2,1200,2400,336.48,Pune,Card
+ORD0875,2024-05-18,Customer_37,Headphones,Electronics,3,2500,7500,1506.45,Bengaluru,Card
+ORD0876,2024-06-22,Customer_139,Keyboard,Electronics,1,1200,1200,178.2,Kolkata,UPI
+ORD0877,2024-12-11,Customer_13,Keyboard,Electronics,1,1200,1200,220.27,Pune,Net Banking
+ORD0878,2024-04-01,Customer_181,Laptop,Electronics,1,55000,55000,9560.24,Kolkata,Cash
+ORD0879,2024-12-09,Customer_208,Table,Furniture,3,6000,18000,4677.07,Pune,Net Banking
+ORD0880,2024-12-23,Customer_120,Bottle,Accessories,2,300,600,60.26,Pune,Net Banking
+ORD0881,2024-04-24,Customer_37,Table,Furniture,4,6000,24000,4404.48,Bengaluru,Cash
+ORD0882,2024-12-06,Customer_85,Pen,Stationery,2,20,40,9.36,Hyderabad,Net Banking
+ORD0883,2024-02-27,Customer_90,Printer,Electronics,1,12000,12000,1132.56,Kolkata,Net Banking
+ORD0884,2024-11-05,Customer_148,Keyboard,Electronics,3,1200,3600,896.21,Nagpur,UPI
+ORD0885,2024-11-28,Customer_19,Pen,Stationery,1,20,20,3.03,Bengaluru,Net Banking
+ORD0886,2024-11-13,Customer_63,Pen,Stationery,5,20,100,17.1,Nagpur,Net Banking
+ORD0887,2024-12-21,Customer_152,Pen,Stationery,1,20,20,3.1,Chennai,Net Banking
+ORD0888,2024-04-30,Customer_45,Bottle,Accessories,3,300,900,179.82,Pune,Net Banking
+ORD0889,2024-06-15,Customer_143,Mouse,Electronics,5,700,3500,738.98,Pune,Net Banking
+ORD0890,2024-02-05,Customer_154,Keyboard,Electronics,3,1200,3600,1045.06,Pune,Net Banking
+ORD0891,2024-02-01,Customer_24,Notebook,Stationery,4,80,320,71.01,Delhi,Card
+ORD0892,2024-12-04,Customer_39,Bottle,Accessories,1,300,300,73.97,Kolkata,Cash
+ORD0893,2024-04-10,Customer_53,Pen,Stationery,5,20,100,20.71,Hyderabad,Cash
+ORD0894,2024-08-10,Customer_184,Bottle,Accessories,3,300,900,253.86,Hyderabad,UPI
+ORD0895,2024-09-18,Customer_104,Bottle,Accessories,1,300,300,64.36,Nagpur,Cash
+ORD0896,2024-01-28,Customer_1,Laptop,Electronics,3,55000,165000,45909.05,Hyderabad,UPI
+ORD0897,2024-12-25,Customer_152,Table,Furniture,1,6000,6000,790.52,Chennai,Cash
+ORD0898,2024-10-06,Customer_55,Pen,Stationery,4,20,80,13.12,Nagpur,Net Banking
+ORD0899,2024-07-03,Customer_216,Keyboard,Electronics,2,1200,2400,485.26,Chennai,Card
+ORD0900,2024-02-06,Customer_166,Table,Furniture,2,6000,12000,1314.49,Mumbai,Card
+ORD0901,2024-03-10,Customer_22,Printer,Electronics,4,12000,48000,14135.74,Nagpur,Net Banking
+ORD0902,2024-11-15,Customer_47,Printer,Electronics,5,12000,60000,17080.11,Kolkata,Net Banking
+ORD0903,2024-04-25,Customer_48,Headphones,Electronics,4,2500,10000,1646.37,Chennai,UPI
+ORD0904,2024-05-01,Customer_183,Bottle,Accessories,4,300,1200,319.56,Bengaluru,Net Banking
+ORD0905,2024-01-20,Customer_146,Headphones,Electronics,5,2500,12500,2009.17,Kolkata,Cash
+ORD0906,2024-12-19,Customer_21,Mouse,Electronics,5,700,3500,650.78,Nagpur,Cash
+ORD0907,2024-11-08,Customer_23,Printer,Electronics,5,12000,60000,5832.7,Delhi,Net Banking
+ORD0908,2024-06-08,Customer_157,Mouse,Electronics,5,700,3500,894.54,Mumbai,Cash
+ORD0909,2024-09-19,Customer_232,Headphones,Electronics,1,2500,2500,457.88,Kolkata,Cash
+ORD0910,2024-05-30,Customer_75,Pen,Stationery,3,20,60,17.48,Nagpur,UPI
+ORD0911,2024-10-15,Customer_67,Bottle,Accessories,3,300,900,215.94,Mumbai,Net Banking
+ORD0912,2024-12-02,Customer_75,Bottle,Accessories,2,300,600,123.62,Mumbai,Cash
+ORD0913,2024-02-09,Customer_218,Printer,Electronics,1,12000,12000,1294.81,Bengaluru,Cash
+ORD0914,2024-05-11,Customer_4,Keyboard,Electronics,5,1200,6000,850.88,Pune,Card
+ORD0915,2024-07-08,Customer_207,Bottle,Accessories,2,300,600,135.01,Nagpur,Cash
+ORD0916,2024-09-27,Customer_221,Chair,Furniture,4,3500,14000,1676.89,Mumbai,Cash
+ORD0917,2024-03-19,Customer_215,Mouse,Electronics,2,700,1400,295.43,Kolkata,Net Banking
+ORD0918,2024-11-22,Customer_43,Pen,Stationery,2,20,40,9.01,Delhi,Cash
+ORD0919,2024-02-29,Customer_14,Laptop,Electronics,3,55000,165000,40624.07,Nagpur,Net Banking
+ORD0920,2024-09-29,Customer_60,Pen,Stationery,4,20,80,11.7,Chennai,Net Banking
+ORD0921,2024-08-10,Customer_4,Printer,Electronics,3,12000,36000,4029.59,Bengaluru,Net Banking
+ORD0922,2024-12-15,Customer_245,Pen,Stationery,3,20,60,17.5,Mumbai,UPI
+ORD0923,2024-08-09,Customer_157,Headphones,Electronics,3,2500,7500,2177.7,Bengaluru,Cash
+ORD0924,2024-05-10,Customer_168,Table,Furniture,3,6000,18000,4617.17,Chennai,Net Banking
+ORD0925,2024-09-23,Customer_87,Chair,Furniture,5,3500,17500,4366.41,Nagpur,Cash
+ORD0926,2024-02-04,Customer_4,Headphones,Electronics,1,2500,2500,570.04,Chennai,UPI
+ORD0927,2024-06-28,Customer_57,Headphones,Electronics,1,2500,2500,577.02,Bengaluru,Cash
+ORD0928,2024-02-17,Customer_15,Chair,Furniture,1,3500,3500,298.25,Delhi,UPI
+ORD0929,2024-03-07,Customer_97,Mouse,Electronics,1,700,700,187.89,Nagpur,UPI
+ORD0930,2024-12-04,Customer_240,Keyboard,Electronics,3,1200,3600,521.3,Pune,Net Banking
+ORD0931,2024-12-07,Customer_198,Table,Furniture,4,6000,24000,5574.93,Hyderabad,Cash
+ORD0932,2024-02-01,Customer_98,Keyboard,Electronics,1,1200,1200,169.2,Chennai,Cash
+ORD0933,2024-05-15,Customer_46,Laptop,Electronics,3,55000,165000,47888.49,Kolkata,UPI
+ORD0934,2024-04-01,Customer_166,Printer,Electronics,2,12000,24000,5142.39,Kolkata,UPI
+ORD0935,2024-04-21,Customer_158,Keyboard,Electronics,5,1200,6000,1494.69,Pune,Net Banking
+ORD0936,2024-02-06,Customer_147,Table,Furniture,1,6000,6000,526.02,Bengaluru,Net Banking
+ORD0937,2024-11-23,Customer_1,Laptop,Electronics,4,55000,220000,24804.55,Mumbai,Net Banking
+ORD0938,2024-07-19,Customer_148,Table,Furniture,2,6000,12000,2808.15,Mumbai,Net Banking
+ORD0939,2024-02-05,Customer_139,Printer,Electronics,4,12000,48000,8105.32,Delhi,UPI
+ORD0940,2024-10-01,Customer_240,Pen,Stationery,4,20,80,8.53,Hyderabad,Cash
+ORD0941,2024-11-27,Customer_24,Table,Furniture,4,6000,24000,2211.43,Hyderabad,Cash
+ORD0942,2024-05-28,Customer_166,Mouse,Electronics,4,700,2800,692.44,Delhi,Card
+ORD0943,2024-12-04,Customer_49,Headphones,Electronics,1,2500,2500,732.13,Bengaluru,Net Banking
+ORD0944,2024-11-19,Customer_113,Mouse,Electronics,3,700,2100,392.76,Delhi,Card
+ORD0945,2024-10-30,Customer_62,Laptop,Electronics,2,55000,110000,9413.82,Kolkata,Net Banking
+ORD0946,2024-09-12,Customer_137,Mouse,Electronics,5,700,3500,775.42,Kolkata,UPI
+ORD0947,2024-01-22,Customer_104,Laptop,Electronics,3,55000,165000,15234.78,Pune,Card
+ORD0948,2024-10-01,Customer_39,Headphones,Electronics,4,2500,10000,2868.2,Delhi,UPI
+ORD0949,2024-01-10,Customer_121,Laptop,Electronics,2,55000,110000,20631.25,Mumbai,Card
+ORD0950,2024-01-26,Customer_232,Keyboard,Electronics,1,1200,1200,141.47,Bengaluru,UPI
+ORD0951,2024-10-29,Customer_17,Printer,Electronics,5,12000,60000,7053.1,Pune,UPI
+ORD0952,2024-04-22,Customer_17,Printer,Electronics,5,12000,60000,15349.11,Delhi,Net Banking
+ORD0953,2024-12-16,Customer_148,Notebook,Stationery,4,80,320,48.43,Nagpur,Cash
+ORD0954,2024-06-20,Customer_17,Chair,Furniture,1,3500,3500,736.68,Pune,Cash
+ORD0955,2024-07-08,Customer_142,Keyboard,Electronics,4,1200,4800,561.46,Nagpur,Net Banking
+ORD0956,2024-02-21,Customer_203,Chair,Furniture,5,3500,17500,1556.69,Chennai,Card
+ORD0957,2024-01-04,Customer_46,Laptop,Electronics,4,55000,220000,21506.97,Pune,Cash
+ORD0958,2024-04-15,Customer_37,Pen,Stationery,4,20,80,18.59,Bengaluru,Net Banking
+ORD0959,2024-11-08,Customer_178,Pen,Stationery,2,20,40,11.46,Mumbai,Card
+ORD0960,2024-11-17,Customer_212,Printer,Electronics,5,12000,60000,17343.93,Bengaluru,Cash
+ORD0961,2024-04-08,Customer_31,Pen,Stationery,1,20,20,4.05,Pune,Cash
+ORD0962,2024-11-16,Customer_169,Headphones,Electronics,5,2500,12500,1603.01,Delhi,Cash
+ORD0963,2024-03-17,Customer_176,Laptop,Electronics,2,55000,110000,11526.83,Kolkata,Net Banking
+ORD0964,2024-01-23,Customer_14,Keyboard,Electronics,2,1200,2400,545.84,Hyderabad,Cash
+ORD0965,2024-11-11,Customer_207,Chair,Furniture,4,3500,14000,1894.26,Kolkata,UPI
+ORD0966,2024-03-31,Customer_41,Mouse,Electronics,1,700,700,198.43,Mumbai,Net Banking
+ORD0967,2024-04-30,Customer_185,Headphones,Electronics,1,2500,2500,238.97,Kolkata,Cash
+ORD0968,2024-06-15,Customer_59,Pen,Stationery,2,20,40,9.77,Pune,Cash
+ORD0969,2024-07-30,Customer_223,Chair,Furniture,1,3500,3500,462.58,Delhi,Net Banking
+ORD0970,2024-09-05,Customer_14,Chair,Furniture,1,3500,3500,642.66,Chennai,Card
+ORD0971,2024-07-17,Customer_96,Chair,Furniture,5,3500,17500,3151.71,Nagpur,Net Banking
+ORD0972,2024-04-13,Customer_86,Chair,Furniture,3,3500,10500,3093.53,Nagpur,UPI
+ORD0973,2024-02-26,Customer_219,Bottle,Accessories,1,300,300,42.52,Kolkata,Net Banking
+ORD0974,2024-04-22,Customer_227,Pen,Stationery,2,20,40,9.89,Bengaluru,Card
+ORD0975,2024-10-10,Customer_219,Bottle,Accessories,2,300,600,124.31,Delhi,UPI
+ORD0976,2024-04-20,Customer_152,Pen,Stationery,5,20,100,18.76,Kolkata,Net Banking
+ORD0977,2024-05-06,Customer_64,Table,Furniture,1,6000,6000,1443.62,Hyderabad,Net Banking
+ORD0978,2024-10-29,Customer_243,Bottle,Accessories,2,300,600,165.72,Nagpur,UPI
+ORD0979,2024-08-28,Customer_188,Pen,Stationery,1,20,20,1.78,Mumbai,Net Banking
+ORD0980,2024-12-22,Customer_211,Headphones,Electronics,4,2500,10000,1854.39,Pune,Net Banking
+ORD0981,2024-01-07,Customer_178,Printer,Electronics,2,12000,24000,2358.72,Chennai,Card
+ORD0982,2024-11-27,Customer_24,Keyboard,Electronics,3,1200,3600,522.27,Mumbai,Net Banking
+ORD0983,2024-10-19,Customer_192,Table,Furniture,2,6000,12000,2816.72,Mumbai,Net Banking
+ORD0984,2024-07-26,Customer_48,Printer,Electronics,2,12000,24000,6535.77,Hyderabad,Net Banking
+ORD0985,2024-12-19,Customer_86,Laptop,Electronics,1,55000,55000,9057.04,Mumbai,Cash
+ORD0986,2024-11-09,Customer_139,Pen,Stationery,3,20,60,14.01,Delhi,UPI
+ORD0987,2024-01-29,Customer_132,Bottle,Accessories,3,300,900,217.68,Hyderabad,UPI
+ORD0988,2024-11-12,Customer_11,Mouse,Electronics,4,700,2800,449.2,Hyderabad,Cash
+ORD0989,2024-10-14,Customer_182,Keyboard,Electronics,5,1200,6000,1410.43,Delhi,Card
+ORD0990,2024-11-28,Customer_123,Notebook,Stationery,2,80,160,31.8,Delhi,Card
+ORD0991,2024-09-14,Customer_175,Notebook,Stationery,3,80,240,66.61,Chennai,Cash
+ORD0992,2024-08-19,Customer_125,Laptop,Electronics,1,55000,55000,8911.05,Pune,Net Banking
+ORD0993,2024-08-19,Customer_159,Headphones,Electronics,5,2500,12500,3473.49,Hyderabad,UPI
+ORD0994,2024-07-19,Customer_230,Chair,Furniture,4,3500,14000,1388.91,Nagpur,Cash
+ORD0995,2024-02-27,Customer_179,Mouse,Electronics,1,700,700,81.37,Nagpur,Net Banking
+ORD0996,2024-11-17,Customer_6,Keyboard,Electronics,2,1200,2400,466.92,Bengaluru,Net Banking
+ORD0997,2024-08-03,Customer_114,Headphones,Electronics,2,2500,5000,921.3,Mumbai,Cash
+ORD0998,2024-04-28,Customer_214,Chair,Furniture,1,3500,3500,296.97,Hyderabad,Net Banking
+ORD0999,2024-06-16,Customer_125,Bottle,Accessories,3,300,900,201.84,Kolkata,Net Banking
+ORD1000,2024-06-05,Customer_44,Table,Furniture,5,6000,30000,3270.9,Bengaluru,Card
